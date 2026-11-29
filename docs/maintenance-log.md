@@ -4,21 +4,17 @@
 
 ## 次回候補
 
+- **【重要】11/29にオーナーが203記事を一括修正**（コミット 89f81e2「確認できない経験の主張を203記事から一括削除」。147記事の title/seoTitle/description を含む）。このため**12/6まではほぼ全記事が7日ルールの対象**（11/29時点で直近7日に変更のない公開記事は約100本）、**一括修正で description 等を変えた記事は2027/1/28まで60日ルールの対象**。対象抽出は必ず `git log` で確認する。これにより「確認できない一人称の体験談」と description の「実体験ベース」の次回候補はほぼ解消（11/29に公開記事を再検索し、本文の「一人旅歴○年／実際に検証／リアルな体験談／検証済み」は0件）
+- **title・description に経験の主張が残る3記事**（一括修正の対象外だったもの）：florence-winter-solo-travel-guide-2025（description「プロが伝授」）・male-minimalist-winter-packing-2025（「実証」）・year-end-solo-travel-hidden-spots-2025（「体験ベースで」）。いずれも seoTitle/description を10/25以前に変更しているため**12/24以降**に修正。year-end は12/24では年末年始直前なので、description の変更は年明けでもよい
+- **year-end-solo-travel-hidden-spots-2025 の残り**（11/29に輪島を修正、**12/6以降**）：輪島の Day 3「千里浜なぎさドライブウェイ」は冬は高波で通行止めになりやすく、震災後の通行状況も一次情報で未確認。末尾の「最終更新日 2026年9月19日」は記事全体を再確認したら更新。summer-beach-island-solo-travel-2026 の「輪島の朝市」も夏前に必要なら出張朝市の補足を
+- **トルコ記事のリラ建て交通費**（izmir・bursa・antalya、11/29調査）：İZBAN は2026年4月1日から距離制（報道では最初の20kmまで40TL＋1kmごと1.5TL）で、本文の「15TRY」は大幅に安いが、公式サイト（izban.com.tr）はJS描画で運賃を取得できず未修正。「バスマネ駅からİZBANでセルチュクへ」も、İZBANはテペキョイ乗換・TCDD地域列車はバスマネ発のため路線の記述も要確認。turkey-safety-female-guide-2026 の危険レベル表は外務省（052、2024年5月15日版）と一致していることを11/29に確認済み
 - **ケニア記事の残り**（kenya-solo-travel-guide-2025、11/22以降）：「マサイマラ国立保護区入場料 80 USD/日」は、業界サイト・報道ではナロク郡が2025年から7〜12月200USD・1〜6月100USDに改定とされるが、一次情報（ナロク郡の告示）が取れず未修正。etakenya.go.ke はJS描画で料金を自動取得できず、eTA料金（本文30 USD／予算内訳3,500 KES）と、報道にある「2026年10月から非アフリカ国籍者に旅行保険の加入が必須」も未確認。一次情報が取れたら更新。title・description の「実体験ベース」も60日ルール確認のうえ修正候補
 - **K-ETA延長の残り**：busan-solo-travel-winter-2027 の description「K-ETA免除の期限（2026年12月31日）」は11/2設定のため**2027/1/1以降**に「2027年12月31日まで延長」へ直す（本文は11/27修正済み）。solo-travel-budget-planning-guide-2025 の「K-ETA免除で手続き不要(2026年末まで)」は11/24変更のため**12/1以降**に「2027年末まで」へ。一次情報は韓国観光公社 `https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1596082`（WebFetchで取得可。k-eta.go.kr の掲示板の直接取得は不可）
 - **電子渡航認証の料金の定期確認**：11/15時点の公式料金＝カナダ eTA CAN$7（canada.ca、WebFetchで取得可）、豪州 ETA AUD20・アプリのみ・12か月有効（immi.homeaffairs.gov.au、curlで取得可）、英国 ETA £20（gov.uk、curlで取得可。london-solo-travel-2025 は対応済み）、NZeTA アプリNZ$17／Web NZ$23＋IVL NZ$100（INZの料金表。newzealand記事は対応済み）
 - **ETIAS の導入状況**：europe-year-end・germany・itaria・latvia-riga・pari の各記事は「2026年10月時点で未導入」。11/14時点で開始日は未発表（EU公式ページは自動取得できず、報道ベース）。開始日が発表されたら各記事を更新。2026年中の開始と書いている記事がないかも確認
 - **ESTA料金は毎年10月ごろインフレ調整で改定される**（HR-1。FY2027は2026年10月16日から$40.62、連邦官報 2026-20185）。2027年10月ごろに govinfo.gov の官報（`https://www.govinfo.gov/content/pkg/FR-<日付>/html/<文書番号>.htm`、federalregister.gov 本体はアクセス制限あり。文書番号は federalregister.gov の API `/api/v1/documents.json?conditions[term]=...` で検索可）で次の改定額を確認する
 - **ガラパゴス記事の title・seoTitle・description の季節の誤り**（galapagos-solo-travel-december-2025、**12/24以降**）：本文は11/13にチャールズ・ダーウィン財団の情報（12〜5月=暖かく雨の多いホットシーズン、6〜11月=涼しく乾いたガルーア）で修正済み。title「乾季ベストシーズン」・seoTitle「乾季の8日間プラン」・description「乾季で海も陸も最高の季節」「実体験ベース」が残る。title は「乾季」→「ホットシーズン入り」程度の小幅修正に。本文の「1USD=157円(2026年9月現在)」も実勢と照合する
-- **「確認できない一人称の体験談」の続き**：11/11・11/13・11/16・11/17・11/18・11/19・11/20・11/21・11/23・11/24・11/25・11/28で計99本を修正。同じ定型文（冒頭「一人旅歴5年のトリフレ編集部が実際に検証した〜プラン」「リアルな体験談とともに」、FAQ「編集部の実体験では〜予算内に収まりました」「実際に検証済み」）が多数の記事に残る。次の候補（公開・直近7日の変更なし）：sanfrancisco-winter-solo-travel-guide-2025・san-sebastian-solo-travel-guide-2025・saudi-arabia-solo-travel-guide-2025（FAQ A2「編集部の調査では」）・pari-solo-travel-2025・phuquoc・phuket・peru・penang・patagonia・palau・overseas-*・oosaka ほか約120本（11/23に w〜so、11/24に solo-travel-*、11/28に sl〜po の10本を修正済み）。抽出：`grep -l -E "一人旅歴[0-9]+年|実際に検証|実体験|筆者が|[0-9]{2}歳[・）]|編集部.{0,10}調査" content/posts/*.mdx` から draft と直近7日変更分を除く。solo-travel-credit-card-overseas-2026 は「18〜25歳」等の誤検出。egypt-solo-travel-winter-packing-guide-2025 は title に「実体験で徹底解説」があり、florence 記事の関連リンク文言にも転記されている（title 修正時はリンク文言も合わせる）
-- **description に「実体験ベース」が残る記事（11/28の修正分）**：shinkansen-solo-travel-distance-routes-2026・shanghai-solo-travel-guide-2025・seattle-solo-travel-3nights-4days-budget-200k-2026・san-francisco-solo-travel-3nights-4days-budget-200k-2026・rwanda-solo-travel-guide-2025・roma-solo-travel-2025・poland-solo-travel-guide-2025（description は10/1変更で60日ルールは11/30に明けるが、本文を11/28に変更したため7日ルールにより**12/5以降**）、singapore-solo-gourmet-2025・rotterdam-solo-travel-2026（10/25変更のため**12/24以降**）。slovenia-croatia は description に該当表現なし
-- **description に「実体験ベース」が残る記事（11/25の修正分）**：solo-hotel-booking-checkin-guide-2025（10/25変更のため**12/24以降**。本文は11/25修正済み）
 - **solo-daytrip-recommendations-2025 の出典付き統計**：冒頭の「エクスペディア調査：世界の旅行者の63%が第2の旅行先に関心、日本48%」（Unpack'25）と「OZmall調査：61%がリフレッシュ」は出典名があるため据え置き。原典で数字を確認できたら残し、違えば修正
-- **description に「実体験ベース」が残る記事（11/18の修正分）**：greece-solo-travel-2025・florence-winter-solo-travel-guide-2025（florence は description に「プロが伝授」。いずれも10/25変更のため**12/24以降**）
-- **description に「実体験ベース」が残る記事（11/16の修正分）**：newyork・morocco・india は11/24に削除済み。kyushu-winter-onsen-solo-travel-2025・solo-travel-bag-selection-guide-2025（「一人旅歴5年の編集部が実体験ベースで」）・male-minimalist-winter-packing-2025（「実証」）（10/25変更のため**12/24以降**）
-- **description に「実体験ベース」が残る記事**（60日ルールで本文のみ修正）：srilanka-december-solo-travel-complete-guide-2025（「実践プランと安全対策を実体験ベースで紹介」、12/24以降）、tunisia-female-solo-travel-guide-2025（12/24以降）、galapagos（上記）、losangeles-winter-female-solo-travel-december-2025・solo-travel-language-barrier-trouble-guide-2025（12/24以降。前者は「実体験ベースの安心プラン」、後者は「実体験ベースで紹介」）、solo-travel-accommodation-trouble-guide-2025（title に「実体験から学ぶ」、12/24以降）
-- **description に「実体験ベース」が残る記事（11/20の修正分）**：tokai-solo-travel-recommendations-2025・tohoku-solo-travel-guide-2025・thailand-solo-gourmet-2025・taipei-solo-travel-2nights-3days-budget-100k-2025・sweden-solo-travel-guide-2025（9/22変更・11/20本文変更のため**11/27以降**）、toronto-niagara-solo-3nights-4days-budget-200k-2026・tanzania-solo-travel-2025・takayama-winter-solo-travel-2nights-3days-2025・switzerland-zurich-solo-travel-4nights-6days-budget-350k-2026（10/25変更のため**12/24以降**）。taiwan-november-solo-packing-guide-2025 は description に該当表現なし
-- **description に「実体験ベース」が残る記事（11/19の修正分）**：vancouver-winter-solo-christmas-cafe-guide-2025・uzbekistan-samarkand-solo-travel-4nights-6days-2025（10/25変更のため**12/24以降**）
 - **バンクーバー冬記事の残り**（vancouver-winter-solo-christmas-cafe-guide-2025、11/26以降）：Day 2 のキャピラノ吊り橋 Canyon Lights（10:00-14:00の行程、69.95 CAD）が夜間イルミネーションの開催時間・料金と合っているか公式（capbridge.com）で確認。マーケット内のホットワイン10 CAD・ソーセージ12 CADは未確認のまま。予算表の「2025-11-27時点」表記も
 - **中東の危険情報の定期確認**：UAE（042）・オマーン（047）・カタール（048）・クウェート（049）・バーレーン（053）は6/25からレベル2、サウジ（050）は10/22に主要州レベル3、イスラエル（044）はガザ以外レベル2、エジプト（094）は大カイロ・ルクソール・アスワン等レベル1、モロッコ（124）は全土レベル1、チュニジア（113）は主要部レベル1（いずれも11/12確認、11/19に全9か国とサウジの更新日が変わっていないことを再確認）。URLは `https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_<番号>.html`。変更があればドバイ・サウジ・卒業旅行記事の注記を更新する。経由地としてのドーハ/ドバイ（乗継便の記述）は対象外とした
 - **トルコ記事の残り**（turkey-solo-travel-guide-2025 は11/22に入場料を更新済みのため**11/29以降**）：turkey-solo-travel-guide-2025 の行程内のホテル（Museum Hotel 1泊500TRY等）・気球ツアー（400TRY）・国内線（300TRY）・ハマム・Havaist（15TRY）は大幅に古い（注記で対応）。アヤソフィア（外国人有料）・地下宮殿の公式料金が取れたら記入。ほか、交通費・食事代などリラ建ての一般物価（ブルサ行き長距離バス200TRY、イズミールのタクシー初乗り15TRY、各記事の「ホテル宿泊費150-500TRY」など）がインフレで実勢より大幅に安い。バス会社・İZBAN（izban.com.tr）・TCDD等の公式運賃で確認できたものから更新。アンタルヤ考古学博物館（約500リラ）とブルサのイェシル・テュルベ（60TRY）は公式料金を確認できず据え置き（turkishmuseums.com に該当ページなし）
@@ -33,6 +29,20 @@
 - 為替チェック用の考え方：`1<通貨>=<数値>円` / `JPY` 表記を全記事から抽出し、open.er-api.com と fawazahmed0/currency-api の2ソースで比較。範囲表記や「〜」区切りは抽出漏れがあるので正規表現を広げる
 - エジプトの遺跡料金は egymonuments.gov.eg の各ページ「Tickets」欄が一次情報（個別ページはcurlで取得可。一覧は POST /umbraco/api/MapsWebAPI/GetAllMapPins）
 - ボリビア・アルゼンチンは変動相場・高インフレのため円換算の全面書き換えはせず注記で対応した。現地料金が一次情報で取れたら本文を更新
+
+## 2026-11-29：年末年始記事の輪島朝市の古い記述を修正、オーナーの一括修正を次回候補に反映
+
+### やったこと
+- 同日朝のオーナーによる203記事の一括修正（89f81e2）を確認。直近7日に変更のない公開記事は約100本に減ったため、その中から季節もの・料金を含む記事を点検
+- year-end-solo-travel-hidden-spots-2025（2026-2027年末年始向け）：輪島の「2025年末には受入体制が整備予定」（過去の日付の予定）を、輪島市朝市組合の公式サイト（asaichi.info）で確認した現状に修正。焼失した朝市通りでの開催は未再開、2024年7月10日からパワーシティ輪島ワイプラザ内で常設の出張輪島朝市（9:00〜13:00、水曜定休・不定休あり）。おすすめポイントと Day 1 の行程（朝市は13時まで）も合わせて修正。計1記事・3か所。title・seoTitle・description は変更なし（seoTitle 10/25変更のため60日ルール）。lastmod を 2026-11-29 に更新。末尾の最終更新日は記事全体を再確認していないため据え置き
+- 確認のみで変更なし：seishun18-solo-travel-guide-2026-winter（利用期間12/11〜1/11、発売11/27〜、3日間用10,000円・5日間用12,050円、発売終了日とも、Web検索で引用された JR東日本・JR東海のプレスリリースの記載と一致）、turkey-safety-female-guide-2026（外務省危険情報 052 と一致）
+- 内部リンクを全公開記事で点検：存在しない・draft 記事へのリンク0件、末尾スラッシュなし0件、孤立記事0件
+- トルコ記事の İZBAN 等のリラ建て運賃は一次情報が取れず未修正（次回候補へ）
+- 次回候補を整理：一括修正で解消した「体験談」「description の実体験ベース」関連の8項目を削除し、7日・60日ルールへの影響を先頭に記載
+
+### 確認結果
+- `npm run build` 成功。out/ で title（変更なし）・dateModified=2026-11-29・PR表記・修正後の輪島の本文を確認。「2025年末には」は消えた
+- netlify.toml は変更なし
 
 ## 2026-11-28：確認できない一人称の体験談を10記事で修正、シンガポールのGST還付の誤りを修正
 
