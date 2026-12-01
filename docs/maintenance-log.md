@@ -9,8 +9,8 @@
 - **year-end-solo-travel-hidden-spots-2025 の残り**（11/29に輪島を修正、**12/6以降**）：輪島の Day 3「千里浜なぎさドライブウェイ」は冬は高波で通行止めになりやすく、震災後の通行状況も一次情報で未確認。末尾の「最終更新日 2026年9月19日」は記事全体を再確認したら更新。summer-beach-island-solo-travel-2026 の「輪島の朝市」も夏前に必要なら出張朝市の補足を
 - **トルコ記事のリラ建て交通費**（izmir・bursa・antalya、11/29調査）：İZBAN は2026年4月1日から距離制（報道では最初の20kmまで40TL＋1kmごと1.5TL）で、本文の「15TRY」は大幅に安いが、公式サイト（izban.com.tr）はJS描画で運賃を取得できず未修正。「バスマネ駅からİZBANでセルチュクへ」も、İZBANはテペキョイ乗換・TCDD地域列車はバスマネ発のため路線の記述も要確認。turkey-safety-female-guide-2026 の危険レベル表は外務省（052、2024年5月15日版）と一致していることを11/29に確認済み
 - **ケニア記事の残り**（kenya-solo-travel-guide-2025、11/22以降）：「マサイマラ国立保護区入場料 80 USD/日」は、業界サイト・報道ではナロク郡が2025年から7〜12月200USD・1〜6月100USDに改定とされるが、一次情報（ナロク郡の告示）が取れず未修正。etakenya.go.ke はJS描画で料金を自動取得できず、eTA料金（本文30 USD／予算内訳3,500 KES）と、報道にある「2026年10月から非アフリカ国籍者に旅行保険の加入が必須」も未確認。一次情報が取れたら更新。title・description の「実体験ベース」も60日ルール確認のうえ修正候補
-- **冬のイベント記事の日程確認の続き**（11/30にウィーン・国内クリスマス・草津を実施）：christmas-solo-travel-domestic-illumination-2026 の他の6会場（札幌・函館・横浜・あしかが・なばな・神戸ルミナリエ2027）は10/1時点の情報のまま。ほか yamagata-zao-juhyo（樹氷ライトアップ日程）・kinosaki・ise-jingu の冬記事、ヨーロッパのクリスマスマーケット記事（baltic・europe-rail 等。7日ルール確認）に前年の日程が残っていないか確認。vienna 記事の末尾「最終更新日 2025年11月1日」と予算表の注記（1ユーロ=163円）は記事全体を再確認したら更新
-- **K-ETA延長の残り**：busan-solo-travel-winter-2027 の description「K-ETA免除の期限（2026年12月31日）」は11/2設定のため**2027/1/1以降**に「2027年12月31日まで延長」へ直す（本文は11/27修正済み）。solo-travel-budget-planning-guide-2025 の「K-ETA免除で手続き不要(2026年末まで)」は11/24変更のため**12/1以降**に「2027年末まで」へ。一次情報は韓国観光公社 `https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1596082`（WebFetchで取得可。k-eta.go.kr の掲示板の直接取得は不可）
+- **冬のイベント記事の日程確認の続き**（11/30にウィーン・国内クリスマス・草津を実施）：christmas-solo-travel-domestic-illumination-2026 の他の6会場（札幌・函館・横浜・あしかが・なばな・神戸ルミナリエ2027）は10/1時点の情報のまま。yamagata-zao-juhyo は12/1に樹氷ライトアップ日程を反映済み（残り：仙台〜山形蔵王の冬季高速バス〔前シーズンの情報のまま〕とはながさバスの冬ダイヤ。両社サイトは12/1時点でこの環境から接続できず）。ほか kinosaki・ise-jingu の冬記事、ヨーロッパのクリスマスマーケット記事（baltic・europe-rail 等。7日ルール確認）に前年の日程が残っていないか確認。vienna 記事の末尾「最終更新日 2025年11月1日」と予算表の注記（1ユーロ=163円）は記事全体を再確認したら更新
+- **K-ETA延長の残り**：busan-solo-travel-winter-2027 の description「K-ETA免除の期限（2026年12月31日）」は11/2設定のため**2027/1/1以降**に「2027年12月31日まで延長」へ直す（本文は11/27修正済み）。solo-travel-budget-planning-guide-2025 は12/1に対応済み。一次情報は韓国観光公社 `https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1596082`（WebFetchで取得可。k-eta.go.kr の掲示板の直接取得は不可）
 - **電子渡航認証の料金の定期確認**：11/15時点の公式料金＝カナダ eTA CAN$7（canada.ca、WebFetchで取得可）、豪州 ETA AUD20・アプリのみ・12か月有効（immi.homeaffairs.gov.au、curlで取得可）、英国 ETA £20（gov.uk、curlで取得可。london-solo-travel-2025 は対応済み）、NZeTA アプリNZ$17／Web NZ$23＋IVL NZ$100（INZの料金表。newzealand記事は対応済み）
 - **ETIAS の導入状況**：europe-year-end・germany・itaria・latvia-riga・pari の各記事は「2026年10月時点で未導入」。11/14時点で開始日は未発表（EU公式ページは自動取得できず、報道ベース）。開始日が発表されたら各記事を更新。2026年中の開始と書いている記事がないかも確認
 - **ESTA料金は毎年10月ごろインフレ調整で改定される**（HR-1。FY2027は2026年10月16日から$40.62、連邦官報 2026-20185）。2027年10月ごろに govinfo.gov の官報（`https://www.govinfo.gov/content/pkg/FR-<日付>/html/<文書番号>.htm`、federalregister.gov 本体はアクセス制限あり。文書番号は federalregister.gov の API `/api/v1/documents.json?conditions[term]=...` で検索可）で次の改定額を確認する
@@ -30,6 +30,17 @@
 - 為替チェック用の考え方：`1<通貨>=<数値>円` / `JPY` 表記を全記事から抽出し、open.er-api.com と fawazahmed0/currency-api の2ソースで比較。範囲表記や「〜」区切りは抽出漏れがあるので正規表現を広げる
 - エジプトの遺跡料金は egymonuments.gov.eg の各ページ「Tickets」欄が一次情報（個別ページはcurlで取得可。一覧は POST /umbraco/api/MapsWebAPI/GetAllMapPins）
 - ボリビア・アルゼンチンは変動相場・高インフレのため円換算の全面書き換えはせず注記で対応した。現地料金が一次情報で取れたら本文を更新
+
+## 2026-12-01：蔵王の樹氷ライトアップ2026-27年の日程を反映、K-ETA免除期限の残り1記事を修正
+
+### やったこと
+- yamagata-zao-juhyo-ginzan-onsen-solo-travel-winter-2027：「樹氷ライトアップは2026-27年の日程は未発表」としていた節・FAQ Q3・まとめ・導入の注記を、蔵王ロープウェイ公式サイト（zaoropeway.co.jp/winter/ の「樹氷ライトアップのご案内」「樹氷幻想回廊ツアーのご案内」に掲載の告知チラシ画像を目視確認）の内容に更新。ライトアップは2026/12/26〜2027/2/23のうち31日間・17:00〜21:00（上り最終 山麓駅19:45発）・往復おとな4,600円／こども2,300円。樹氷幻想回廊ツアー（ナイトクルーザー号）は同じ31日間、山麓駅17・18・19・20時発、おとな8,000円／こども7,000円、定員36名、利用日7日前からWeb予約のみ。計4か所
+- solo-travel-budget-planning-guide-2025：「K-ETA免除で手続き不要(2026年末まで)」→「(2027年末まで。2026年11月発表)」（11/27に確認した韓国観光公社の発表に基づく）。これで公開記事に K-ETA と結びついた「2026年末まで」は busan 記事の description のみ（2027/1/1以降に修正）
+- 計2記事・5か所。title・seoTitle・description は変更なし。2記事の lastmod を 2026-12-01 に更新。情報確認日は記事全体を再確認していないため据え置き（変更箇所に確認日を記載）
+
+### 確認結果
+- `npm run build` 成功。out/ で2記事の title（変更なし）・dateModified=2026-12-01・PR表記・更新後の本文（31日間・19:45発・2027年末まで）を確認。蔵王記事の「未発表」は導入の注記（記事執筆時点の扱いの説明）のみ
+- netlify.toml は変更なし
 
 ## 2026-11-30：冬のイベント記事3本の開催日程を2026年シーズンに更新
 
