@@ -4,7 +4,9 @@
 
 ## 次回候補
 
-- **カンボジアのe-Visa料金の食い違い**（12/3調査）：cambodia-solo-travel-guide-2025 の FAQ Q5「e-Visa 30USD／到着ビザ 36USD」と、cambodia-siemreap-solo-travel-guide-2025・vietnam-cambodia-year-end-tour-2025 の「アライバル$30／eビザ$36」が逆。公式 evisa.gov.kh はボット認証で自動取得できず未修正。WebFetch や大使館サイトで一次情報が取れたら統一する。cambodia-siemreap は11/26以降の変更で7日ルール対象（12/4以降）。同記事の危険情報の記載有無も確認
+- **ヨーロッパのクリスマスマーケット記事に2025年の開催期間が残っている**（12/4調査。開催中のシーズンなので早めに）：central-eastern-europe-christmas-market-solo-2025（プラハ・ブダペスト・ウィーンの期間「2025年11月29日~2026年1月6日」等、約10か所）、baltic-states-solo-november-christmas-2025（タリン・リガ・ヴィリニュスの期間、約6か所）、europe-rail-solo-travel-december-2025・europe-year-end-solo-7days-2025・slovenia-croatia-winter-solo-2025・central-europe-prague-budapest-train-solo-travel-2025。いずれも7日以内の変更はオーナーの一括修正（11/29）のみで、**12/6以降**は通常どおり対象。各市の公式サイトで2026年の日程を確認して更新する（germany 記事は12/4に対応済み。ドイツの各市・ローテンブルク観光局・muenchen.de・visitfrankfurt.travel・christkindlesmarkt.de は curl で取得可）
+- **germany-christmas-market-solo-travel-2025 の予算表**：「観光・入場料 10€（1,650円）」が Day 5 のノイシュヴァンシュタイン城（€21＋予約手数料€2.50、12/4更新）と合っていない。合計・予算15万円の内訳と連動するため、直すなら表と本文の合計をまとめて再計算する。末尾の「最終更新日 2025年10月24日」と「1EUR=165円（2025年10月）」（12/4の実勢約174円、ずれ+5.4%で閾値未満）も記事全体を再確認したら更新
+- **カンボジアのe-Visa料金の食い違い**（12/3調査。12/4も evisa.gov.kh はボット認証、在カンボジア日本大使館サイトは403、駐日カンボジア大使館は接続不可で未確認）：cambodia-solo-travel-guide-2025 の FAQ Q5「e-Visa 30USD／到着ビザ 36USD」と、cambodia-siemreap-solo-travel-guide-2025・vietnam-cambodia-year-end-tour-2025 の「アライバル$30／eビザ$36」が逆。公式 evisa.gov.kh はボット認証で自動取得できず未修正。WebFetch や大使館サイトで一次情報が取れたら統一する。cambodia-siemreap は11/26以降の変更で7日ルール対象（12/4以降）。同記事の危険情報の記載有無も確認
 - **カンボジアの危険情報の定期確認**（004、2026年7月2日発出：タイ国境30km以内レベル3・30〜50kmレベル2・他レベル1）。変更があれば vietnam-cambodia-year-end-tour-2025・cambodia-solo-travel-guide-2025 を更新
 - **【重要】11/29にオーナーが203記事を一括修正**（コミット 89f81e2「確認できない経験の主張を203記事から一括削除」。147記事の title/seoTitle/description を含む）。このため**12/6まではほぼ全記事が7日ルールの対象**（11/29時点で直近7日に変更のない公開記事は約100本）、**一括修正で description 等を変えた記事は2027/1/28まで60日ルールの対象**。対象抽出は必ず `git log` で確認する。これにより「確認できない一人称の体験談」と description の「実体験ベース」の次回候補はほぼ解消（11/29に公開記事を再検索し、本文の「一人旅歴○年／実際に検証／リアルな体験談／検証済み」は0件）
 - **title・description に経験の主張が残る3記事**（一括修正の対象外だったもの）：florence-winter-solo-travel-guide-2025（description「プロが伝授」）・male-minimalist-winter-packing-2025（「実証」）・year-end-solo-travel-hidden-spots-2025（「体験ベースで」）。いずれも seoTitle/description を10/25以前に変更しているため**12/24以降**に修正。year-end は12/24では年末年始直前なので、description の変更は年明けでもよい
@@ -33,6 +35,23 @@
 - 為替チェック用の考え方：`1<通貨>=<数値>円` / `JPY` 表記を全記事から抽出し、open.er-api.com と fawazahmed0/currency-api の2ソースで比較。範囲表記や「〜」区切りは抽出漏れがあるので正規表現を広げる
 - エジプトの遺跡料金は egymonuments.gov.eg の各ページ「Tickets」欄が一次情報（個別ページはcurlで取得可。一覧は POST /umbraco/api/MapsWebAPI/GetAllMapPins）
 - ボリビア・アルゼンチンは変動相場・高インフレのため円換算の全面書き換えはせず注記で対応した。現地料金が一次情報で取れたら本文を更新
+
+## 2026-12-04：ドイツのクリスマスマーケット記事の開催期間・営業時間を2026年の公式情報に更新
+
+### やったこと
+- germany-christmas-market-solo-travel-2025：4会場の開催期間が2025年のまま、営業時間も誤りがあったため、各公式サイト（curl で取得）で2026年の情報を確認して更新。7日以内の変更はオーナーの一括修正（11/29）のみだが、開催中のシーズンに前年の日程を載せているのは事実の誤りとして対応
+  - フランクフルト（visitfrankfurt.travel）：11/23〜12/22、月-土10-21時・日11-21時（旧記載「金土22時まで」は誤り）
+  - ニュルンベルク（christkindlesmarkt.de）：11/27〜12/24、毎日10-21時（初日22時、24日14時まで。旧記載「金土22時まで」は誤り）。開会式（プロローグ）は11/27に開催済みと修正
+  - ローテンブルク（rothenburg-tourismus.de）：11/20〜12/23、日-木11-19時・金土11-20時、11/22休み（旧記載「月-木10:30-21:00」等は誤り）。名称「レヒター・クリスマスマーケット」→「ライタースマルクト」。夕方に閉まるため訪問時間の目安を追記
+  - ミュンヘン（muenchen.de）：11/20〜12/24、月-土10-21時・日10-20時、24日14時まで、11/22休み
+  - ノイシュヴァンシュタイン城の入場料 €17.5 → €21（2026年料金）＋オンライン予約手数料€2.50（neuschwanstein.de の Admission fees 2026）
+  - 導入の「2025年11月下旬から12月24日まで」「2025年最新情報」、FAQ Q10（会場ごとの最終日）を修正
+- 計1記事・約10か所。title・seoTitle・description は変更なし。lastmod を 2026-12-04 に更新。為替（1EUR=165円）は実勢約174円（open.er-api.com）とのずれ+5.4%で据え置き。末尾の最終更新日は予算表などを再確認していないため据え置き
+- カンボジアのe-Visa料金は公式サイトが今回も取得できず未修正
+
+### 確認結果
+- `npm run build` 成功。out/ で title（変更なし）・dateModified=2026-12-04・PR表記・更新後の本文（2026年11月23日・11月27日・11月20日・ライタースマルクト・€21）を確認。「2025年11月2x日」の開催期間は消えた
+- netlify.toml は変更なし
 
 ## 2026-12-03：ベトナム・カンボジア年末年始記事のビザ・危険情報・行程の誤りを修正、カンボジア記事の危険情報を現行版に更新
 
