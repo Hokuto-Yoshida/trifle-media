@@ -4,7 +4,8 @@
 
 ## 次回候補
 
-- **ヨーロッパのクリスマスマーケット記事に2025年の開催期間が残っている**（12/4調査。開催中のシーズンなので早めに）：central-eastern-europe-christmas-market-solo-2025（プラハ・ブダペスト・ウィーンの期間「2025年11月29日~2026年1月6日」等、約10か所）、baltic-states-solo-november-christmas-2025（タリン・リガ・ヴィリニュスの期間、約6か所）、europe-rail-solo-travel-december-2025・europe-year-end-solo-7days-2025・slovenia-croatia-winter-solo-2025・central-europe-prague-budapest-train-solo-travel-2025。いずれも7日以内の変更はオーナーの一括修正（11/29）のみで、**12/6以降**は通常どおり対象。各市の公式サイトで2026年の日程を確認して更新する（germany 記事は12/4に対応済み。ドイツの各市・ローテンブルク観光局・muenchen.de・visitfrankfurt.travel・christkindlesmarkt.de は curl で取得可）
+- **ヨーロッパのクリスマスマーケット記事に2025年の開催期間が残っている（残り）**（12/5に central-eastern-europe・baltic-states は対応済み）：europe-rail-solo-travel-december-2025・europe-year-end-solo-7days-2025・slovenia-croatia-winter-solo-2025・central-europe-prague-budapest-train-solo-travel-2025。**12/6以降**は通常どおり対象。2026年の日程の一次情報：プラハ（trhypraha.cz・prague.eu/en/christmas-markets/）、ブダペスト（vorosmartyclassicxmas.hu/en/opening-hours・adventbazilika.hu/en/）、ウィーン（christkindlmarkt.at・weihnachtsmarkt-schoenbrunn.at）、タリン（visitestonia.com/tallinn-christmas-market）、リガ（liveriga.com/en/14135-christmas-in-riga、主催 vzt.lv）、ヴィリニュス（govilnius.lt の2026年8月の発表）。いずれも curl で取得可（budapestchristmas.com は403）。リュブリャナ・ザグレブは未調査
+- **central-eastern-europe-christmas-market-solo-2025 の残り**：末尾の「最終更新日 2025年11月22日」・予算表の「2025年11月時点」、HUF・CZK建ての料金（セーチェーニ温泉6,000HUF、国会議事堂ツアー5,000HUF、マーチャーシュ教会2,000HUF等）は未確認。tags の「2025年12月」も
 - **germany-christmas-market-solo-travel-2025 の予算表**：「観光・入場料 10€（1,650円）」が Day 5 のノイシュヴァンシュタイン城（€21＋予約手数料€2.50、12/4更新）と合っていない。合計・予算15万円の内訳と連動するため、直すなら表と本文の合計をまとめて再計算する。末尾の「最終更新日 2025年10月24日」と「1EUR=165円（2025年10月）」（12/4の実勢約174円、ずれ+5.4%で閾値未満）も記事全体を再確認したら更新
 - **カンボジアのe-Visa料金の食い違い**（12/3調査。12/4も evisa.gov.kh はボット認証、在カンボジア日本大使館サイトは403、駐日カンボジア大使館は接続不可で未確認）：cambodia-solo-travel-guide-2025 の FAQ Q5「e-Visa 30USD／到着ビザ 36USD」と、cambodia-siemreap-solo-travel-guide-2025・vietnam-cambodia-year-end-tour-2025 の「アライバル$30／eビザ$36」が逆。公式 evisa.gov.kh はボット認証で自動取得できず未修正。WebFetch や大使館サイトで一次情報が取れたら統一する。cambodia-siemreap は11/26以降の変更で7日ルール対象（12/4以降）。同記事の危険情報の記載有無も確認
 - **カンボジアの危険情報の定期確認**（004、2026年7月2日発出：タイ国境30km以内レベル3・30〜50kmレベル2・他レベル1）。変更があれば vietnam-cambodia-year-end-tour-2025・cambodia-solo-travel-guide-2025 を更新
@@ -35,6 +36,25 @@
 - 為替チェック用の考え方：`1<通貨>=<数値>円` / `JPY` 表記を全記事から抽出し、open.er-api.com と fawazahmed0/currency-api の2ソースで比較。範囲表記や「〜」区切りは抽出漏れがあるので正規表現を広げる
 - エジプトの遺跡料金は egymonuments.gov.eg の各ページ「Tickets」欄が一次情報（個別ページはcurlで取得可。一覧は POST /umbraco/api/MapsWebAPI/GetAllMapPins）
 - ボリビア・アルゼンチンは変動相場・高インフレのため円換算の全面書き換えはせず注記で対応した。現地料金が一次情報で取れたら本文を更新
+
+## 2026-12-05：中欧3都市・バルト三国のクリスマスマーケット記事の開催期間を2026年の公式情報に更新
+
+### やったこと
+- 開催中のシーズンに前年の日程を載せているのは事実の誤りとして、7日ルール（オーナーの一括修正11/29）の例外で対応（12/4の germany 記事と同じ扱い）
+- central-eastern-europe-christmas-market-solo-2025：各公式サイト（curl で取得）で2026年の日程・営業時間を確認して更新
+  - プラハ 旧市街広場・ヴァーツラフ広場：2026/11/28〜2027/1/6、10:00-22:00（trhypraha.cz・prague.eu）
+  - ブダペスト ヴルシュマルティ広場：11/13〜12/31（手工芸品の屋台と子ども列車は12/28まで、12/31は年越しイベントで翌3時まで）、日-木11-21時・金土11-22時、12/24は10-14時、12/25・26は11-18時（vorosmartyclassicxmas.hu）。旧記載「1月上旬まで」は誤り
+  - 聖イシュトヴァーン大聖堂前（Advent Bazilika）：11/13〜2027/1/1、日-木11-22時・金土11-23時（adventbazilika.hu）
+  - ウィーン 市庁舎前：11/13〜12/26、毎日10-22時（12/24は18:30まで）。シェーンブルン：11/6〜2027/1/6、12/23まで10-21時・12/24は16時・12/25以降19時まで（旧記載「12月26日まで・11:00-21:00」は誤り）
+  - Day 7 の「8:00-11:00 市庁舎前マーケット」は開場前のため 10:00-11:30 に修正
+  - FAQ Q5「クリスマス当日はほとんどのクリスマスマーケットが休業」は誤り（プラハ・シェーンブルンは1/6まで、ヴルシュマルティは12/25・26も営業）のため書き換え
+  - 導入の「2025年最新」、まとめの「2025年12月」を修正。開催情報の節に確認日（2026年12月5日）の注記を追加。計約14か所
+- baltic-states-solo-november-christmas-2025：タリン 11/20〜2027/1/6（Visit Estonia）、リガ 11/27〜2027/1/3（Live Riga、主催 vzt.lv で11/27開幕を確認）、ヴィリニュス 11/28〜12/27（Go Vilnius の2026年8月の発表）に更新。「2025年11月は3都市のマーケットが同時開催」を、2026年は11/28以降と修正し、モデルコースなら11/24以降の出発で3都市とも間に合う旨を注記。計約7か所
+- 計2記事・約21か所。title・seoTitle・description は変更なし。2記事の lastmod を 2026-12-05 に更新。末尾の最終更新日は料金などを再確認していないため据え置き
+
+### 確認結果
+- `npm run build` 成功。out/ で2記事の title（変更なし）・dateModified=2026-12-05・PR表記・更新後の本文（2026年11月13日〜、11月20日〜2027年1月6日 等）を確認。本文の「2025年11月」の開催期間は消えた（残るのは公開日・末尾の最終更新日・予算表の時点表記）
+- netlify.toml は変更なし
 
 ## 2026-12-04：ドイツのクリスマスマーケット記事の開催期間・営業時間を2026年の公式情報に更新
 
