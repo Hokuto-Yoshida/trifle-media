@@ -4,7 +4,7 @@
 
 ## 次回候補
 
-- **ヨーロッパのクリスマスマーケット記事に2025年の開催期間が残っている（残り）**（12/5に central-eastern-europe・baltic-states は対応済み）：europe-rail-solo-travel-december-2025・europe-year-end-solo-7days-2025・slovenia-croatia-winter-solo-2025・central-europe-prague-budapest-train-solo-travel-2025。**12/6以降**は通常どおり対象。2026年の日程の一次情報：プラハ（trhypraha.cz・prague.eu/en/christmas-markets/）、ブダペスト（vorosmartyclassicxmas.hu/en/opening-hours・adventbazilika.hu/en/）、ウィーン（christkindlmarkt.at・weihnachtsmarkt-schoenbrunn.at）、タリン（visitestonia.com/tallinn-christmas-market）、リガ（liveriga.com/en/14135-christmas-in-riga、主催 vzt.lv）、ヴィリニュス（govilnius.lt の2026年8月の発表）。いずれも curl で取得可（budapestchristmas.com は403）。リュブリャナ・ザグレブは未調査
+- **ヨーロッパのクリスマスマーケット記事の残り**（12/6に europe-year-end・central-europe-prague-budapest・slovenia-croatia・europe-rail を対応し、2025年の開催期間の記載は解消）：slovenia-croatia-winter-solo-2025 の導入「2025年冬は、ザグレブのクリスマスマーケットが『ヨーロッパベスト3』に選ばれる」と本文の「3年連続第1位」は未確認（European Best Destinations の受賞歴で確認、**12/13以降**）。リュブリャナのマーケット日程は未調査。europe-year-end-solo-7days-2025 のプラハ城入場料250コルナ（hrad.cz は curl で取得できず未確認）、シェーンブルン宮殿22ユーロ・CAT 12ユーロも未確認。2026年の日程の一次情報：プラハ（prague.eu/en/christmas-markets/）、ブダペスト（vorosmartyclassicxmas.hu/en/opening-hours）、ウィーン（christkindlmarkt.at・weihnachtsmarkt-schoenbrunn.at）、ザグレブ（adventzagreb.com のページ内JSON「main_date」）、タリン・リガ・ヴィリニュスは12/5の項を参照
 - **central-eastern-europe-christmas-market-solo-2025 の残り**：末尾の「最終更新日 2025年11月22日」・予算表の「2025年11月時点」、HUF・CZK建ての料金（セーチェーニ温泉6,000HUF、国会議事堂ツアー5,000HUF、マーチャーシュ教会2,000HUF等）は未確認。tags の「2025年12月」も
 - **germany-christmas-market-solo-travel-2025 の予算表**：「観光・入場料 10€（1,650円）」が Day 5 のノイシュヴァンシュタイン城（€21＋予約手数料€2.50、12/4更新）と合っていない。合計・予算15万円の内訳と連動するため、直すなら表と本文の合計をまとめて再計算する。末尾の「最終更新日 2025年10月24日」と「1EUR=165円（2025年10月）」（12/4の実勢約174円、ずれ+5.4%で閾値未満）も記事全体を再確認したら更新
 - **カンボジアのe-Visa料金の食い違い**（12/3調査。12/4も evisa.gov.kh はボット認証、在カンボジア日本大使館サイトは403、駐日カンボジア大使館は接続不可で未確認）：cambodia-solo-travel-guide-2025 の FAQ Q5「e-Visa 30USD／到着ビザ 36USD」と、cambodia-siemreap-solo-travel-guide-2025・vietnam-cambodia-year-end-tour-2025 の「アライバル$30／eビザ$36」が逆。公式 evisa.gov.kh はボット認証で自動取得できず未修正。WebFetch や大使館サイトで一次情報が取れたら統一する。cambodia-siemreap は11/26以降の変更で7日ルール対象（12/4以降）。同記事の危険情報の記載有無も確認
@@ -36,6 +36,25 @@
 - 為替チェック用の考え方：`1<通貨>=<数値>円` / `JPY` 表記を全記事から抽出し、open.er-api.com と fawazahmed0/currency-api の2ソースで比較。範囲表記や「〜」区切りは抽出漏れがあるので正規表現を広げる
 - エジプトの遺跡料金は egymonuments.gov.eg の各ページ「Tickets」欄が一次情報（個別ページはcurlで取得可。一覧は POST /umbraco/api/MapsWebAPI/GetAllMapPins）
 - ボリビア・アルゼンチンは変動相場・高インフレのため円換算の全面書き換えはせず注記で対応した。現地料金が一次情報で取れたら本文を更新
+
+## 2026-12-06：年末年始ヨーロッパ7日間記事ほか3記事のクリスマスマーケット日程を2026年の公式情報に更新
+
+### やったこと
+- 開催中のシーズンに前年の日程・誤った情報を載せているのは事実の誤りとして対応（次回候補の残り4記事）。各公式サイトを curl で取得して2026年の日程を確認
+- europe-year-end-solo-7days-2025（年末年始直前の記事）：
+  - 「2026-2027年クリスマスマーケット最新スケジュール」が2025年の日程のままだったのを更新。ウィーン市庁舎前 2026/11/13〜12/26・10-22時（12/24は18:30まで、christkindlmarkt.at。旧記載「18:00まで」）、シェーンブルン宮殿前 11/6〜2027/1/6（12/25以降10-19時）を追記、プラハ 11/28〜2027/1/6・10-22時（prague.eu）、ブダペスト ヴルシュマルティ広場 11/13〜12/31・日-木11-21時/金土11-22時、手工芸品の屋台は12/28まで、12/31は翌3時まで（vorosmartyclassicxmas.hu。旧記載「1月1日まで・10:00-20:00・12/31は24:00まで」は誤り）
+  - Day 2 の「市庁舎前クリスマスマーケット」は、記事の想定日程（12/26〜1/3の9連休）では Day 2 が12/27で終了後になるため、12/27以降はシェーンブルン宮殿前のマーケットへ行くよう修正
+  - 「12月26日以降 クリスマスマーケットは継続」「12月31日 クリスマスマーケット:特別営業」を会場ごとの実際の期間に修正
+  - FAQ Q5「ウィーンとプラハはユーロ」は誤り（チェコはチェココルナ）。両替の目安にコルナを追加
+  - 為替（1EUR=180円・1CZK≒7.28円・1HUF=0.5円）は実勢（174円・7.14円・0.47円、open.er-api.com）とのずれが8%未満で据え置き
+- central-europe-prague-budapest-train-solo-travel-2025：導入・まとめの「2025年11月は」を年の入らない表現に、FAQ Q8 に2026年のプラハ・ブダペストの開催期間を追記
+- slovenia-croatia-winter-solo-2025：FAQ Q6 にアドベント・イン・ザグレブの2026-27年の期間（2026/11/28〜2027/1/7、adventzagreb.com）を追記
+- europe-rail-solo-travel-december-2025：まとめの「2025年12月、」を「この冬、」に（「開催期間：11月下旬～12月24日／一部は年末まで継続（ウィーンなど）」は一般論として正しいため据え置き）
+- 計4記事・約11か所。title・seoTitle・description は変更なし。4記事の lastmod を 2026-12-06 に更新。末尾の最終更新日は記事全体を再確認していないため据え置き
+
+### 確認結果
+- `npm run build` 成功。out/ で4記事の title（変更なし）・dateModified=2026-12-06・PR表記・更新後の本文（2026年11月13日〜12月26日・シェーンブルン宮殿前・チェココルナ・翌3:00まで・2027年1月7日 等）を確認。europe-year-end の「2025年11月」は予算表の時点表記のみ
+- netlify.toml は変更なし
 
 ## 2026-12-05：中欧3都市・バルト三国のクリスマスマーケット記事の開催期間を2026年の公式情報に更新
 
