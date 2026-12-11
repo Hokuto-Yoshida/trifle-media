@@ -4,6 +4,8 @@
 
 ## 次回候補
 
+- **weekend-solo-travel-osaka-kobe-2025 の予算の矛盾**（12/11に周遊パス・入場料を修正、次は**12/18以降**）：予算表の「交通費（往復）15,000円＝東京⇔大阪新幹線（自由席・金券ショップ利用）」と本文の「片道約7,500円」が、同記事の参照欄「片道約13,870円」と矛盾（往復だけで約2.8万円）。食事も「5,500円」と内訳（1,500＋3,000＋4,500＝9,000円）が合わない。title の「予算3.5万円」自体が成り立たないため、直すなら予算表・本文・title（seoTitle）をまとめて見直す（title・description は2025-12-03公開以降の変更履歴を `git log -p` で確認）。高速バス・LCC前提に組み替える案も
+- **外部リンクの残り**（12/11に公開記事の外部URL 564件を走査）：europe-year-end-solo-7days-2025 の「プラハ:https://www.prague.eu/en/christmas」がトップページへ転送される（**12/13以降**に prague.eu/en/christmas-markets/ 等へ。12/6変更のため7日ルール）。403（138件、ボット対策が大半）と、この環境から接続できない約20サイト（bambooairways.com＝DNS解決不可、tazawako.org・tourism.gov.bt・mongoliatourism.gov.mn・sansebastianturismo.com・hokutetsu.co.jp・rdb.rw・kws.go.ke 等）は未判定。転送で到達できる旧URL（swpc.noaa.gov→spaceweather.gov、czechtourism.com→visitczechia.com、eurail.com→interrail.com 等）は据え置き。走査は `grep -o -P "https?://[\x21-\x7e]+"` で抽出し（日本語を含むURLは別途）、`<title>` の「404/not found/見つかりません」でソフト404も確認した
 - **ヨーロッパのクリスマスマーケット記事の残り**（12/6に europe-year-end・central-europe-prague-budapest・slovenia-croatia・europe-rail を対応し、2025年の開催期間の記載は解消）：slovenia-croatia-winter-solo-2025 の導入「2025年冬は、ザグレブのクリスマスマーケットが『ヨーロッパベスト3』に選ばれる」と本文の「3年連続第1位」は未確認（European Best Destinations の受賞歴で確認、**12/13以降**）。リュブリャナのマーケット日程は未調査。europe-year-end-solo-7days-2025 のプラハ城入場料250コルナ（hrad.cz は curl で取得できず未確認）、シェーンブルン宮殿22ユーロ・CAT 12ユーロも未確認。2026年の日程の一次情報：プラハ（prague.eu/en/christmas-markets/）、ブダペスト（vorosmartyclassicxmas.hu/en/opening-hours）、ウィーン（christkindlmarkt.at・weihnachtsmarkt-schoenbrunn.at）、ザグレブ（adventzagreb.com のページ内JSON「main_date」）、タリン・リガ・ヴィリニュスは12/5の項を参照
 - **central-eastern-europe-christmas-market-solo-2025 の残り**：末尾の「最終更新日 2025年11月22日」・予算表の「2025年11月時点」、HUF・CZK建ての料金（セーチェーニ温泉6,000HUF、国会議事堂ツアー5,000HUF、マーチャーシュ教会2,000HUF等）は未確認。tags の「2025年12月」も
 - **germany-christmas-market-solo-travel-2025 の予算表**：「観光・入場料 10€（1,650円）」が Day 5 のノイシュヴァンシュタイン城（€21＋予約手数料€2.50、12/4更新）と合っていない。合計・予算15万円の内訳と連動するため、直すなら表と本文の合計をまとめて再計算する。末尾の「最終更新日 2025年10月24日」と「1EUR=165円（2025年10月）」（12/4の実勢約174円、ずれ+5.4%で閾値未満）も記事全体を再確認したら更新
@@ -37,6 +39,26 @@
 - 為替チェック用の考え方：`1<通貨>=<数値>円` / `JPY` 表記を全記事から抽出し、open.er-api.com と fawazahmed0/currency-api の2ソースで比較。範囲表記や「〜」区切りは抽出漏れがあるので正規表現を広げる
 - エジプトの遺跡料金は egymonuments.gov.eg の各ページ「Tickets」欄が一次情報（個別ページはcurlで取得可。一覧は POST /umbraco/api/MapsWebAPI/GetAllMapPins）
 - ボリビア・アルゼンチンは変動相場・高インフレのため円換算の全面書き換えはせず注記で対応した。現地料金が一次情報で取れたら本文を更新
+
+## 2026-12-11：外部リンク切れの点検（公開記事の外部URL 564件）と、移転した公式サイト6記事のリンク修正、大阪周遊パスの料金を2026年度版に更新
+
+### やったこと
+- 公開記事の外部URL（アフィリエイト・画像を除く564件）を curl で走査。404・ソフト404・別ページへの転送を確認
+- 明確なリンク切れ1件：weekend-solo-travel-osaka-kobe-2025 の「大阪周遊パス公式」osaka-info.jp/osp/（404ページへ転送）→ 公式の osaka-amazing-pass.com/ に差し替え。あわせて同記事の古い料金を一次情報で修正
+  - 大阪周遊パス：「2日券2,800円」→ 2026年度版 1day 3,500円／2day 5,000円（大人のみ、QRコード乗車券。スルッとKANSAI協議会 2026/3/5 の発表資料 s260305.pdf）。予算表の現地交通費（3,000円）は都度払い前提の説明に改め、パスは施設を多く回る日に検討する書き方に
+  - 梅田スカイビル空中庭園展望台：1,500円 → 大人2,000円（skybldg.co.jp の料金表）
+  - 大阪城天守閣：600円 → 大人1,200円（大阪観光局 osaka-info.jp のスポットページ）
+  - lastmod を2026-12-11に（末尾の最終更新日・予算表の「2026-07-25時点」は記事全体を再確認していないため据え置き）
+- 移転済みの公式サイトのリンクを新URLに（旧URLは転送で到達するが、転送先が別ドメイン・別運営表記のもの）：
+  - hiroshima-miyajima-solo-2nights-3days-2026：hiroshima-navi.or.jp → dive-hiroshima.com（「【公式】Dive! Hiroshima」）
+  - sanfrancisco-winter-solo-travel-guide-2025：alcatrazcruises.com → alcatrazcitycruises.com（City Cruises、Official Provider）
+  - kanazawa-solo-1night-2days-winter-2026・kanazawa-solo-2nights-3days-winter-2025：兼六園 pref.ishikawa.jp/siro-niwa/kenrokuen/ → shiro-niwa.pref.ishikawa.lg.jp/kenrokuen-garden/（石川県金沢城・兼六園管理事務所）
+  - geneva-solo-travel-guide-2026：国連欧州本部 unog.ch → ungeneva.org/en
+- 計6記事・約12か所。title・seoTitle・description は変更なし。7日以内に変更した記事は対象外（europe-year-end のプラハのリンクは次回候補へ）
+
+### 確認結果
+- `npm run build` 成功。out/ で6記事の新URLを確認、旧URL（osaka-info.jp/osp）は0件。大阪記事の title（変更なし）・dateModified=2026-12-11・PR表記・更新後の本文（2day 5,000円・大人1,200円・大人2,000円）を確認
+- netlify.toml は変更なし
 
 ## 2026-12-10：チェンライ記事の花祭り（第23回チェンライ・ドークマイガーム）の2026-27年の会期を公式発表で更新
 
