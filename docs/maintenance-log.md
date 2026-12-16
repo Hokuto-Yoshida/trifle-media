@@ -38,10 +38,26 @@
 - **旅券手数料の改定（2026年7月1日申請分から）**：国内10年旅券は窓口9,300円・オンライン8,900円、18歳以上の5年旅券は廃止（神奈川県パスポートセンター `https://www.pref.kanagawa.jp/docs/h6d/passport/fee.html` で確認、curl可。外務省・在外公館サイトは curl/WebFetch とも403）。国際観光旅客税も同日から3,000円。新記事が旧額（16,300円・1,000円等）を書いていないか時々確認
 - **他のまとめ記事のビザ一覧表**：今回は外務省の安全対策基礎データ（タイ007・台湾008・韓国003・ベトナム015・シンガポール005・マレーシア017・フィリピン013・カンボジア004・インドネシア002、URLは `https://www.anzen.mofa.go.jp/info/pcsafetymeasure_<番号>.html`）でアジア9か国を確認した。欧米・中東・南米を含む一覧表（first-overseas-solo-travel-complete-guide-2026、budget-200k-overseas-solo-travel-best15-2026 など）も同様に照合する
 - **為替の次回チェックは12月下旬ごろ**（11/22実施、12/7にBRLのみ実施）。外務省の危険情報ページ番号の調べ方：`pcinfectionspothazardinfo_<番号>.html` の `class="prefName"` に国名が入る（例：アルゼンチン241・ブラジル259・ペルー261・ボリビア262・メキシコ264・米国221・カナダ222）。11/22時点で閾値未満だが近いもの：korea-female / korea-male 1KRW=0.11円（実勢0.118〜0.119円、ずれ約-7%）、boracay 1PHP=2.6円（+4.5%）。リオ記事の本文換算（1BRL≒26円）と予算表は据え置き。
-- **リオ記事の残り**（rio-de-janeiro-solo-travel-2025、12/7に為替・地下鉄・危険情報を対応、次は**12/15以降**）：コルコバード登山電車（往復90 BRL）・キリスト像（80 BRL）・ポン・ジ・アスーカルのロープウェイ（往復140 BRL）・ツアー料金は未確認。公式（tremdocorcovado.rio・bondinho.com.br）で確認できたら更新。外務省のブラジル危険情報は `pcinfectionspothazardinfo_259.html`（大リオ圏レベル1、2026/2/20発出）
+- **リオ記事の残り**（rio-de-janeiro-solo-travel-2025、12/16に登山電車・ロープウェイを対応、次は**12/23以降**）：公式バン（Paineiras Corcovado）の料金は ingressos.paineirascorcovado.com.br がJS描画・WebFetchでもエラーで未確認（本文は「公式サイトで確認」とした）。予算内訳の「コルコバードの丘・キリスト像ツアー 200 BRL」「ポン・ジ・アスーカル 220 BRL」はツアー前提・公式の210 BRL〜と矛盾しないため据え置き。ツアー料金・植物園（80 BRL）・ニテロイのフェリー（6.8 BRL）は未確認。外務省のブラジル危険情報は `pcinfectionspothazardinfo_259.html`（大リオ圏レベル1、2026/2/20発出）
 - 為替チェック用の考え方：`1<通貨>=<数値>円` / `JPY` 表記を全記事から抽出し、open.er-api.com と fawazahmed0/currency-api の2ソースで比較。範囲表記や「〜」区切りは抽出漏れがあるので正規表現を広げる
 - エジプトの遺跡料金は egymonuments.gov.eg の各ページ「Tickets」欄が一次情報（個別ページはcurlで取得可。一覧は POST /umbraco/api/MapsWebAPI/GetAllMapPins）
 - ボリビア・アルゼンチンは変動相場・高インフレのため円換算の全面書き換えはせず注記で対応した。現地料金が一次情報で取れたら本文を更新
+
+## 2026-12-16：リオ記事のコルコバード登山電車・キリスト像・シュガーローフのロープウェイ料金を公式情報で修正
+
+### やったこと
+- 次回候補のバンクーバー冬記事は12/9変更で7日ルール対象のため見送り、次回候補のリオ記事（12/7以降未変更）を対応
+- rio-de-janeiro-solo-travel-2025（title・seoTitle・description は変更なし）
+  - 登山電車「往復90 BRL」＋キリスト像「入場料80 BRL」→ 公式（tremdocorcovado.rio、curl で取得）の大人 R$139（往復乗車＋キリスト像エリア入場込み、当日料金・日により変動）。入場料は「チケットに含まれる」に修正（別料金としていたのは誤り）
+  - 公式バン「往復70 BRL」→ 料金は公式で取得できず、往復＋入場込み・3つの乗り場（paineirascorcovado.com.br で確認）を記載し、料金は公式サイトで確認とした
+  - ロープウェイ「往復140 BRL」→ 公式（bondinho.com.br/en/ingresso-bondinho）の「R$210〜」（2区間の往復＋公園利用込み）
+  - 「8:30開場直後」→ 公式の営業時間（8:00〜）に合わせ「朝8時台の早い便」
+  - lastmod・末尾の最終更新日を2026-12-16に。円換算は記事の1 BRL≒28円
+- 計1記事・5か所。関連記事（rio 3泊5日は draft、south-america-ranking・budget-guide は該当料金の記載なし）は変更なし
+
+### 確認結果
+- `npm run build` 成功。out/ で title（変更なし）・dateModified=2026-12-16・PR表記・更新後の本文（139 BRL・210 BRL）を確認
+- netlify.toml は変更なし
 
 ## 2026-12-15：伊勢神宮記事の年末年始の参拝時間・交通規制を2026-27年の公式発表で更新
 
