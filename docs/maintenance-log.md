@@ -5,7 +5,8 @@
 ## 次回候補
 
 - **ウィーン関連記事の残り**（12/14にシェーンブルン・CATを3記事で対応、次は**12/21以降**）：austria-solo-travel-guide-2025 の「S7空港快速 4.80 EUR」「空港バス 8 EUR」、ベルヴェデーレ17 EUR・美術史美術館21 EUR・ザルツブルク要塞・モーツァルト生家は未確認。vienna-christmas-market-solo-2025 の「ベルヴェデーレ宮殿：4€（約710円）」は明らかに安すぎ（上宮の公式料金で要確認）、「ウィーンカード72時間 21€」も未確認。oebb.at の空港案内ページは英語URLが404。シェーンブルンの一次情報は `https://www.schoenbrunn.at/en/tickets-and-prices/all-tickets-tours`（curl可）、CATは `https://www.cityairporttrain.com/en/tickets-offers/information-about-cat-tickets/`（curl可）
-- **weekend-solo-travel-osaka-kobe-2025 の予算の矛盾**（12/11に周遊パス・入場料を修正、次は**12/18以降**）：予算表の「交通費（往復）15,000円＝東京⇔大阪新幹線（自由席・金券ショップ利用）」と本文の「片道約7,500円」が、同記事の参照欄「片道約13,870円」と矛盾（往復だけで約2.8万円）。食事も「5,500円」と内訳（1,500＋3,000＋4,500＝9,000円）が合わない。title の「予算3.5万円」自体が成り立たないため、直すなら予算表・本文・title（seoTitle）をまとめて見直す（title・description は2025-12-03公開以降の変更履歴を `git log -p` で確認）。高速バス・LCC前提に組み替える案も
+- **weekend-solo-travel-osaka-kobe-2025 の title・description**（12/19に本文の予算を修正）：本文は「新幹線プラン約5万円／往復夜行バスなら3.5万円以内（ホテル1泊＋車中2泊）」に直した。title（11/14変更）の「2泊3日を予算3.5万円で制覇」と description（11/19変更）の「予算3.5万円で」は、夜行バス案で3.5万円に収まるため矛盾はないが、ホテル2泊の基本プランとは合わない。**2027/1/18以降**に seoTitle・description を「新幹線約5万円・夜行バスなら3.5万円」等に小幅修正を検討（H1は大きく変えない）。夜行バス運賃（高速バスネット `https://www.kousokubus.net/BusRsv/ja/vacantseat/entry?LINE_CD=246&JOSHA_DT=<MMDD>&JOSHA_ST_CD=130039&KOSHA_ST_CD=270010&WEB_HOW_TO_BUY=1`、curlで取得可。帰りは JOSHA_ST_CD=270010&KOSHA_ST_CD=130018）。スマートEXの料金PDFは `https://smart-ex.jp/product/<hayatoku21|hayatoku7|plan/service>/pdf/...`（curl可）。**EXサービスは2027年7月1日予約分から価格改定**（自由席・ひかり/こだま指定席は対象外）なので、2027年7月以降に早特の料金を再確認
+- **誤った内部リンクのアンカー**（12/19に発見）：weekend-overseas-travel-destinations-2026 の「ソウル週末旅行完全ガイド」と、takayama-winter-solo-travel-2nights-3days-2025 の「週末の金沢・高山周遊」が、どちらも weekend-solo-travel-osaka-kobe-2025 にリンクしている（内容が違う）。ソウルは韓国記事（korea-* 等）、高山は hida-takayama-shirakawago-solo-2nights-3days-2026 など適切な記事へ張り替える。ほかにもアンカー文とリンク先のタイトルが食い違う箇所がないか、全記事を機械的に照合するとよい
 - **外部リンクの残り**（12/11に公開記事の外部URL 564件を走査）：europe-year-end のプラハのリンクは12/14に修正済み。403（138件、ボット対策が大半）と、この環境から接続できない約20サイト（bambooairways.com＝DNS解決不可、tazawako.org・tourism.gov.bt・mongoliatourism.gov.mn・sansebastianturismo.com・hokutetsu.co.jp・rdb.rw・kws.go.ke 等）は未判定。転送で到達できる旧URL（swpc.noaa.gov→spaceweather.gov、czechtourism.com→visitczechia.com、eurail.com→interrail.com 等）は据え置き。走査は `grep -o -P "https?://[\x21-\x7e]+"` で抽出し（日本語を含むURLは別途）、`<title>` の「404/not found/見つかりません」でソフト404も確認した
 - **ヨーロッパのクリスマスマーケット記事の残り**（12/6に europe-year-end・central-europe-prague-budapest・slovenia-croatia・europe-rail を対応し、2025年の開催期間の記載は解消）：slovenia-croatia-winter-solo-2025 の導入「2025年冬は、ザグレブのクリスマスマーケットが『ヨーロッパベスト3』に選ばれる」と本文の「3年連続第1位」は未確認（European Best Destinations の受賞歴で確認、**12/13以降**）。リュブリャナのマーケット日程は未調査。europe-year-end-solo-7days-2025 のプラハ城入場料250コルナ（hrad.cz は curl で取得できず未確認）、シェーンブルン宮殿22ユーロ・CAT 12ユーロも未確認。2026年の日程の一次情報：プラハ（prague.eu/en/christmas-markets/）、ブダペスト（vorosmartyclassicxmas.hu/en/opening-hours）、ウィーン（christkindlmarkt.at・weihnachtsmarkt-schoenbrunn.at）、ザグレブ（adventzagreb.com のページ内JSON「main_date」）、タリン・リガ・ヴィリニュスは12/5の項を参照
 - **central-eastern-europe-christmas-market-solo-2025 の残り**（12/13に入場料・為替を対応、次は**12/20以降**）：プラハ城250 CZK（hrad.cz は curl・WebFetch とも403）、国会議事堂ガイドツアー5,000 HUF（parlament.hu・latogatokozpont.parlament.hu とも CAPTCHA。非EU国籍の料金はもっと高い可能性）、空港バスAE 100 CZK（dpp.cz の料金表に記載が見当たらず）は未確認で据え置き。行程の「19:00 夜行列車でブダペストへ（7時間）」→翌7:00着は所要が合わない（実際の夜行の発着時刻を一次情報で確認して直す）。予算表の観光費を値上がり分で17,000円にし合計「約155,000円」としたため、title の「予算15万円」とは約5,000円ずれる（description・title の変更は不要と判断。広がるなら seoTitle を検討）
@@ -42,6 +43,15 @@
 - 為替チェック用の考え方：`1<通貨>=<数値>円` / `JPY` 表記を全記事から抽出し、open.er-api.com と fawazahmed0/currency-api の2ソースで比較。範囲表記や「〜」区切りは抽出漏れがあるので正規表現を広げる
 - エジプトの遺跡料金は egymonuments.gov.eg の各ページ「Tickets」欄が一次情報（個別ページはcurlで取得可。一覧は POST /umbraco/api/MapsWebAPI/GetAllMapPins）
 - ボリビア・アルゼンチンは変動相場・高インフレのため円換算の全面書き換えはせず注記で対応した。現地料金が一次情報で取れたら本文を更新
+
+## 2026-12-19：大阪・神戸週末記事の予算の矛盾を解消（新幹線運賃を公式料金で修正、3.5万円に収まる夜行バス案を追加）
+
+- 対象：weekend-solo-travel-osaka-kobe-2025（1記事）
+- 問題：予算表の交通費「往復15,000円（新幹線自由席・金券ショップ利用、片道約7,500円）」が、同記事の参照欄「自由席 片道13,870円」と矛盾。食事「5,500円」も内訳（9,000円）と不一致。節約テクニックの「回数券のバラ売りで2,000円安い」「EXこだまファミリー早特」は、スマートEXの現行商品一覧（`https://smart-ex.jp/product/`）に存在しない
+- 一次情報（2026-12-19確認）：スマートEXの料金PDF＝東京⇔新大阪 EX早特21（のぞみ指定席）12,980円（2026/3/13乗車分から）、EX早特7（ひかり・こだま指定席）12,490円、スマートEX自由席13,870円。EX U22割は2027/3/31乗車分まで。JRバス関東の時刻表と高速バスネット＝2027/1/15（金）東京→大阪の青春エコドリーム 7,200〜8,200円・グランドリーム 8,200〜10,000円、1/17（日）大阪→東京の青春エコドリーム 4,000〜5,800円
+- 修正内容（8か所）：①予算見出し・総額を「新幹線で行く基本プラン 約5万円（49,960円）」に、交通費をEX早特21の往復25,960円に、食事を9,000円、雑費を1,000円に（合計と内訳を一致させた）②「総額3.5万円以内に収めるなら：往復夜行バス（ホテル1泊＋車中2泊）」の節と表（約30,200〜33,000円）を追加 ③節約テクニックの回数券・EXこだまファミリー早特を、EX早特21/7・学割（乗車券のみ2割引）・EX U22割に差し替え ④学割「20%OFF」を乗車券のみと明記 ⑤導入文・Q2・まとめの「予算35,000円」を新幹線/夜行バスの両案に ⑥Day1の「新幹線自由席で」を「新幹線で」に ⑦参照欄にEX早特21の料金を追記 ⑧lastmod を2026-12-19に
+- title・description は60日ルール（title 11/14、description 11/19変更）のため据え置き。夜行バス案で「予算3.5万円」は成立する
+- 確認：`npm run build` 成功、out/ で該当ページの本文・表を確認
 
 ## 2026-12-18：バンクーバー2記事の公共交通運賃（DayPass・カナダライン・空港追加料金）を TransLink 公式で更新
 
