@@ -130,6 +130,12 @@
   force = true
 
 [[redirects]]
+  from = "/posts/colombia-3cities-bogota-medellin-cartagena-solo-5nights-7days-2025/"
+  to = "/posts/colombia-female-solo-travel-guide-2025/"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/posts/colombia-3cities-bogota-medellin-cartagena-solo-5nights-7days-2026/"
   to = "/posts/colombia-female-solo-travel-guide-2025/"
   status = 301
