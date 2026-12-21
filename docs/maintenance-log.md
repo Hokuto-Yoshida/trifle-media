@@ -4,7 +4,7 @@
 
 ## 次回候補
 
-- **ウィーン関連記事の残り**（12/14にシェーンブルン・CATを3記事で対応、次は**12/21以降**）：austria-solo-travel-guide-2025 の「S7空港快速 4.80 EUR」「空港バス 8 EUR」、ベルヴェデーレ17 EUR・美術史美術館21 EUR・ザルツブルク要塞・モーツァルト生家は未確認。vienna-christmas-market-solo-2025 の「ベルヴェデーレ宮殿：4€（約710円）」は明らかに安すぎ（上宮の公式料金で要確認）、「ウィーンカード72時間 21€」も未確認。oebb.at の空港案内ページは英語URLが404。シェーンブルンの一次情報は `https://www.schoenbrunn.at/en/tickets-and-prices/all-tickets-tours`（curl可）、CATは `https://www.cityairporttrain.com/en/tickets-offers/information-about-cat-tickets/`（curl可）
+- **ウィーン関連記事の残り**（12/21に入場料・ウィーンカード・CAT・空港バスを2記事で対応、次は**12/28以降**）：ウィーン市交通（Wiener Linien）の運賃（austria の「72時間パス21.30 EUR」「1回券・トラム2.60 EUR」、vienna の「地下鉄24時間券 8€」）と S7 の空港〜市内（austria 4.80 EUR・vienna 4.40€。空港公式は「ab Euro 4,10」）は、wienerlinien.at がJS描画で curl・WebFetch とも取得できず未確認。国立歌劇場の立ち見10 EUR も未確認。vienna の総予算が159,400円になり見出し・本文の「予算15万円」と約9,000円ずれる（description にも「予算15万円」。description は60日ルール確認のうえ判断）。一次情報：ベルヴェデーレ `https://www.belvedere.at/en/tickets`、美術史美術館 `https://www.khm.at/en/visit`、ウィーンカード `https://www.viennacitycard.at/en/`（data-name/price 属性）、要塞 `https://www.festung-hohensalzburg.at/en/your-visit/tickets`、モーツァルト生家 `https://mozarteum.at/en/museums/mozarts-birthplace/`、空港バス `https://www.viennaairportbus.com/en/informationen/tickets-und-preise`（すべて curl 可）
 - **weekend-solo-travel-osaka-kobe-2025 の title・description**（12/19に本文の予算を修正）：本文は「新幹線プラン約5万円／往復夜行バスなら3.5万円以内（ホテル1泊＋車中2泊）」に直した。title（11/14変更）の「2泊3日を予算3.5万円で制覇」と description（11/19変更）の「予算3.5万円で」は、夜行バス案で3.5万円に収まるため矛盾はないが、ホテル2泊の基本プランとは合わない。**2027/1/18以降**に seoTitle・description を「新幹線約5万円・夜行バスなら3.5万円」等に小幅修正を検討（H1は大きく変えない）。夜行バス運賃（高速バスネット `https://www.kousokubus.net/BusRsv/ja/vacantseat/entry?LINE_CD=246&JOSHA_DT=<MMDD>&JOSHA_ST_CD=130039&KOSHA_ST_CD=270010&WEB_HOW_TO_BUY=1`、curlで取得可。帰りは JOSHA_ST_CD=270010&KOSHA_ST_CD=130018）。スマートEXの料金PDFは `https://smart-ex.jp/product/<hayatoku21|hayatoku7|plan/service>/pdf/...`（curl可）。**EXサービスは2027年7月1日予約分から価格改定**（自由席・ひかり/こだま指定席は対象外）なので、2027年7月以降に早特の料金を再確認
 - **アンカー文とリンク先の食い違いの残り**（12/20に7日ルール対象外の記事を機械照合して5件修正）：12/20に変更した約70記事は照合対象外だったため、**12/27以降**に同じ照合（アンカー中のカタカナ語・地名がリンク先 title に含まれないものを抽出）を再実行する。kanazawa-solo-2nights-3days-winter-2025 の「[トリフレ](/posts/solo-travel-fun-guide-2025/)で旅行者を探す」は、トリフレのアプリ（サービス）紹介へのリンクとしては不適切だが、正しいリンク先がサイト内にないためオーナー判断で据え置き
 - **外部リンクの残り**（12/11に公開記事の外部URL 564件を走査）：europe-year-end のプラハのリンクは12/14に修正済み。403（138件、ボット対策が大半）と、この環境から接続できない約20サイト（bambooairways.com＝DNS解決不可、tazawako.org・tourism.gov.bt・mongoliatourism.gov.mn・sansebastianturismo.com・hokutetsu.co.jp・rdb.rw・kws.go.ke 等）は未判定。転送で到達できる旧URL（swpc.noaa.gov→spaceweather.gov、czechtourism.com→visitczechia.com、eurail.com→interrail.com 等）は据え置き。走査は `grep -o -P "https?://[\x21-\x7e]+"` で抽出し（日本語を含むURLは別途）、`<title>` の「404/not found/見つかりません」でソフト404も確認した
@@ -43,6 +43,14 @@
 - 為替チェック用の考え方：`1<通貨>=<数値>円` / `JPY` 表記を全記事から抽出し、open.er-api.com と fawazahmed0/currency-api の2ソースで比較。範囲表記や「〜」区切りは抽出漏れがあるので正規表現を広げる
 - エジプトの遺跡料金は egymonuments.gov.eg の各ページ「Tickets」欄が一次情報（個別ページはcurlで取得可。一覧は POST /umbraco/api/MapsWebAPI/GetAllMapPins）
 - ボリビア・アルゼンチンは変動相場・高インフレのため円換算の全面書き換えはせず注記で対応した。現地料金が一次情報で取れたら本文を更新
+
+## 2026-12-21（定例）：ウィーン関連2記事の入場料・交通費を公式情報で更新
+
+- 次回候補「ウィーン関連記事の残り」に対応。各施設の公式サイトで2026年12月21日時点の料金を確認
+- vienna-christmas-market-solo-2025：ベルヴェデーレ「4€」→上宮23€、ウィーンカード72時間「21€」→37€。予算表（交通47€・観光78€・合計159,400円／977€）を再計算。Q12の「50€以上節約」など根拠のない節約額を、カードと交通券の選び方の説明に変更。最終更新日を更新
+- austria-solo-travel-guide-2025：ベルヴェデーレ上宮17→23 EUR・上宮＋下宮25→32 EUR、美術史美術館21→22 EUR（オンライン。窓口24 EUR、2026/9/8から時間指定制）、ホーエンザルツブルク要塞13.50→15.50 EUR（ケーブルカー込みベーシック）、モーツァルト生家12→18 EUR、CAT「16分・12 EUR」→約21分・14.90 EUR（CAT by bus 運行中）、空港バス8→11 EUR。観光費38,500円・総予算253,500円に再計算。最終更新日を更新
+- 修正：2記事・約20か所。title・seoTitle・description は変更なし。lastmod を2026-12-21に
+- 確認：`npm run build` 成功、out/ で2記事の料金・予算表・PR表記を確認。netlify.toml は変更なし
 
 ## 2026-12-20（定例）：内部リンクのアンカー文とリンク先の食い違いを修正
 
