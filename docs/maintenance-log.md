@@ -9,8 +9,8 @@
 - **アンカー文とリンク先の食い違いの残り**（12/20に7日ルール対象外の記事を機械照合して5件修正）：12/20に変更した約70記事は照合対象外だったため、**12/27以降**に同じ照合（アンカー中のカタカナ語・地名がリンク先 title に含まれないものを抽出）を再実行する。kanazawa-solo-2nights-3days-winter-2025 の「[トリフレ](/posts/solo-travel-fun-guide-2025/)で旅行者を探す」は、トリフレのアプリ（サービス）紹介へのリンクとしては不適切だが、正しいリンク先がサイト内にないためオーナー判断で据え置き
 - **外部リンクの残り**（12/11に公開記事の外部URL 564件を走査）：europe-year-end のプラハのリンクは12/14に修正済み。403（138件、ボット対策が大半）と、この環境から接続できない約20サイト（bambooairways.com＝DNS解決不可、tazawako.org・tourism.gov.bt・mongoliatourism.gov.mn・sansebastianturismo.com・hokutetsu.co.jp・rdb.rw・kws.go.ke 等）は未判定。転送で到達できる旧URL（swpc.noaa.gov→spaceweather.gov、czechtourism.com→visitczechia.com、eurail.com→interrail.com 等）は据え置き。走査は `grep -o -P "https?://[\x21-\x7e]+"` で抽出し（日本語を含むURLは別途）、`<title>` の「404/not found/見つかりません」でソフト404も確認した
 - **ヨーロッパのクリスマスマーケット記事の残り**（12/6に europe-year-end・central-europe-prague-budapest・slovenia-croatia・europe-rail を対応し、2025年の開催期間の記載は解消）：slovenia-croatia-winter-solo-2025 の導入「2025年冬は、ザグレブのクリスマスマーケットが『ヨーロッパベスト3』に選ばれる」と本文の「3年連続第1位」は未確認（European Best Destinations の受賞歴で確認、**12/13以降**）。リュブリャナのマーケット日程は未調査。europe-year-end-solo-7days-2025 のプラハ城入場料250コルナ（hrad.cz は curl で取得できず未確認）、シェーンブルン宮殿22ユーロ・CAT 12ユーロも未確認。2026年の日程の一次情報：プラハ（prague.eu/en/christmas-markets/）、ブダペスト（vorosmartyclassicxmas.hu/en/opening-hours）、ウィーン（christkindlmarkt.at・weihnachtsmarkt-schoenbrunn.at）、ザグレブ（adventzagreb.com のページ内JSON「main_date」）、タリン・リガ・ヴィリニュスは12/5の項を参照
-- **central-eastern-europe-christmas-market-solo-2025 の残り**（12/13に入場料・為替を対応、次は**12/20以降**）：プラハ城250 CZK（hrad.cz は curl・WebFetch とも403）、国会議事堂ガイドツアー5,000 HUF（parlament.hu・latogatokozpont.parlament.hu とも CAPTCHA。非EU国籍の料金はもっと高い可能性）、空港バスAE 100 CZK（dpp.cz の料金表に記載が見当たらず）は未確認で据え置き。行程の「19:00 夜行列車でブダペストへ（7時間）」→翌7:00着は所要が合わない（実際の夜行の発着時刻を一次情報で確認して直す）。予算表の観光費を値上がり分で17,000円にし合計「約155,000円」としたため、title の「予算15万円」とは約5,000円ずれる（description・title の変更は不要と判断。広がるなら seoTitle を検討）
-- **ハンガリー記事の残り**（hungary-solo-travel-guide-2025、12/13対応、次は**12/20以降**）：「7日間パス 6,300 HUF」は BKK の料金表（bkk.hu/en/tickets-and-passes/prices/）に7日券が見当たらず未確認。国会議事堂11,000 HUF・ドナウ川クルーズ・ケーブルカー3,600 HUF・漁夫の砦1,200 HUF・ブダペスト歴史博物館3,800 HUF は未確認。予算内訳（食事の「1,000 HUF×5回＝2,200円」など）の端数が合っていない箇所あり
+- **central-eastern-europe-christmas-market-solo-2025 の残り**（12/23に夜行列車の時刻を修正、次は**12/30以降**）：プラハ城250 CZK（hrad.cz は curl・WebFetch とも403）、国会議事堂ガイドツアー5,000 HUF（CAPTCHA）、空港バスAE 100 CZK は未確認で据え置き。夜行の「移動費＋宿泊費 約6,000円」（予算表・節約テクニック1）は寝台・クシェットの実売価格で未確認（ČD e-shop はJS描画）。予算合計「約155,000円」と title の「予算15万円」のずれ（約5,000円）は据え置き。ČD の線区時刻表PDFは `https://www.cd.cz/jizdni-rad/tratove-jizdni-rady/` の一覧から取得可（2027年版は `files/k002-zmena-za-tisku.pdf`、pdftotext -layout で読める）。Metropol は IC 577 プラハ本駅21:58→（EN 477）ブダペスト・ニュガティ8:29（ČD の夜行列車ページ `https://www.cd.cz/nase-vlaky/nocni-vlaky/ceske-drahy/Budapest/-33074/`）。運休日の脚注は列の対応が読み取れず未記載
+- **ハンガリー記事の残り**（hungary-solo-travel-guide-2025、12/23に予算内訳を修正、次は**12/30以降**）：国会議事堂11,000 HUF（本文中に「日本語オーディオガイド 11,000 HUF」もあり要整理）・ドナウ川クルーズ・ケーブルカー3,600 HUF・漁夫の砦1,200 HUF・ブダペスト歴史博物館3,800 HUF は未確認。BKK の料金（1回券500・24時間2,750・72時間5,750・空港バス2,500 HUF）は12/23に bkk.hu/en/tickets-and-passes/prices/ で一致を確認。72時間パス所持者の空港バス（100E）は「Add-on 1,000 Ft」の要否を未確認。末尾の「最終更新日 2025年10月7日」は記事全体を再確認したら更新。為替は記事内0.49円/HUF・実勢0.4716円（ずれ4%で閾値未満）
 - **germany-christmas-market-solo-travel-2025 の残り**（12/12に鉄道・入場料・合計を修正、次は**12/19以降**）：予算合計が約16.8万円になり、title・seoTitle・description の「予算15万円」と食い違う。title は11/08、description は11/29に変更しているため、**2027/1/28以降**に seoTitle・description を「15万円台〜」等に小幅修正（H1 の title は大きく変えない）。また行程はフランクフルト（Day 1）・ニュルンベルク（Day 2-3）・ミュンヘン（Day 4-5）・フランクフルト（Day 6）で**現地6泊**なのに「5泊7日」「宿泊（5泊）」になっている。直すなら泊数・宿泊費・合計・title をまとめて（Day 6 を帰国便の夜発にする等）。為替1EUR=165円（12/12の実勢174.1円、ずれ5.5%で閾値未満）
 - **germany-solo-travel-complete-guide-2025 の残り**（12/22に予算・レイルパス・入場料を修正、次は**12/29以降**）：title・description の「予算30万円」は本文の「目標30万円・標準約35.5万円／節約版約30万円」と矛盾しないため据え置き（description は11/18変更、変えるなら**2027/1/17以降**）。クリスマス博物館6€・聖ペーター教会の塔5€・各市の1日券（ベルリン8.80€等）・空港Sバーン5.50€、サンスーシの「日本語オーディオガイドあり」は未確認。節約テクニック1（オフシーズンで約10万円）・4（リージョナルパスで約15,000円）の金額は根拠未確認。ETIAS の記述（2026年10月時点）は導入発表があれば更新。ツェツィーリエンホーフ宮殿の再開が発表されたら本文を戻す（SPSG `https://www.spsg.de/en/palaces-gardens/object/cecilienhof-palace/`）
 - **カンボジアのe-Visa料金の食い違い**（12/3調査。12/4も evisa.gov.kh はボット認証、在カンボジア日本大使館サイトは403、駐日カンボジア大使館は接続不可で未確認）：cambodia-solo-travel-guide-2025 の FAQ Q5「e-Visa 30USD／到着ビザ 36USD」と、cambodia-siemreap-solo-travel-guide-2025・vietnam-cambodia-year-end-tour-2025 の「アライバル$30／eビザ$36」が逆。公式 evisa.gov.kh はボット認証で自動取得できず未修正。WebFetch や大使館サイトで一次情報が取れたら統一する。cambodia-siemreap は11/26以降の変更で7日ルール対象（12/4以降）。同記事の危険情報の記載有無も確認
@@ -43,6 +43,19 @@
 - 為替チェック用の考え方：`1<通貨>=<数値>円` / `JPY` 表記を全記事から抽出し、open.er-api.com と fawazahmed0/currency-api の2ソースで比較。範囲表記や「〜」区切りは抽出漏れがあるので正規表現を広げる
 - エジプトの遺跡料金は egymonuments.gov.eg の各ページ「Tickets」欄が一次情報（個別ページはcurlで取得可。一覧は POST /umbraco/api/MapsWebAPI/GetAllMapPins）
 - ボリビア・アルゼンチンは変動相場・高インフレのため円換算の全面書き換えはせず注記で対応した。現地料金が一次情報で取れたら本文を更新
+
+## 2026-12-23：中欧クリスマスマーケット記事の夜行列車の時刻と、ハンガリー記事の予算内訳の計算ずれを修正
+
+### やったこと
+- 対象：central-eastern-europe-christmas-market-solo-2025・hungary-solo-travel-guide-2025（2記事。いずれも前回変更は12/13で7日ルール外。次回候補から）
+- 次回候補の rio（12/16変更）は7日ルール境界のため見送り。florence・male-minimalist・year-end・galapagos の title/description は12/24以降のため見送り
+- 中欧記事：Day 3「19:00 夜行列車でブダペストへ（7時間）」→翌7:00着は所要が合わなかった。チェコ鉄道（ČD）の2027年版線区時刻表（002線、2026/12/13から有効）で Metropol（IC 577）プラハ本駅21:58発、ČD 公式の夜行列車ページで EN 477 ブダペスト・ニュガティ駅8:29着を確認し、Day 3 の発車時刻・Day 4 の到着時刻を修正。到着後の行程（ブダ城散策）を10:00開始に、チェックアウト後の過ごし方を1行追加
+- ハンガリー記事：予算内訳の各項目の合計がカテゴリ額と合っていなかった（宿泊21,000 HUF×4泊＝約41,000円なのに38,000円、観光の内訳合計約18,000円なのに25,000円、食事の掛け算が「490円×5回＝2,200円」等、交通の内訳約6,750円なのに12,000円、雑費の内訳約5,730円なのに8,000円）。内訳どおりに宿泊41,000・観光18,000・交通7,000・雑費6,000円とし、食事は掛け算を直してカフェ代で22,000円に調整、差額を「予備費11,000円」として表に追加（総額200,000円は維持。title・description の「予算20万円」と整合）
+- BKK の公式料金表に「7日間パス」がないため（12/23確認）、節約テクニックの「7日間パス 6,300 HUF」を1回券500 HUF（車内購入700 HUF）・10回券4,500 HUFに差し替え
+- lastmod を両記事とも2026-12-23に。title・seoTitle・description は変更なし。修正件数：中欧3か所（時刻2・行程1）、ハンガリー 予算内訳1式＋交通パス1件
+
+### 確認結果
+- `npm run build` 成功。out/ で両記事の title・修正箇所（8:29到着、予備費、1回券）を確認
 
 ## 2026-12-22：ドイツ一人旅完全ガイドの予算内訳の崩れ（内訳合計40万円）とジャーマンレイルパス・入場料の誤りを公式情報で修正
 
