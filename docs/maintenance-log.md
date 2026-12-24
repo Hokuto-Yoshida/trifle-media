@@ -4,6 +4,7 @@
 
 ## 次回候補
 
+- **エクアドル記事の残り**（ecuador-solo-travel-guide-2025、12/24に入島料を修正、次は**12/31以降**）：title・description の「予算50万円」と本文の総予算518,000円（見出しは「50万円台」）のずれ。title 等は11/19以前から未変更のため、必要なら「50万円台」へ小幅修正を検討。為替1USD=150円（実勢161.8円、ずれ-7.3%で閾値未満、8%を超えたら円換算を更新）。予算表の「2025-10-16時点」・導入の「2025年10月最新の治安情報」は外務省の危険情報（エクアドル）を確認したら更新。国内線・ツアー料金は未確認。入島料の現金払いの要否は公式ページに記載がなく、記事の「現金」表記は Day 2 以外削除済み
 - **ウィーン関連記事の残り**（12/21に入場料・ウィーンカード・CAT・空港バスを2記事で対応、次は**12/28以降**）：ウィーン市交通（Wiener Linien）の運賃（austria の「72時間パス21.30 EUR」「1回券・トラム2.60 EUR」、vienna の「地下鉄24時間券 8€」）と S7 の空港〜市内（austria 4.80 EUR・vienna 4.40€。空港公式は「ab Euro 4,10」）は、wienerlinien.at がJS描画で curl・WebFetch とも取得できず未確認。国立歌劇場の立ち見10 EUR も未確認。vienna の総予算が159,400円になり見出し・本文の「予算15万円」と約9,000円ずれる（description にも「予算15万円」。description は60日ルール確認のうえ判断）。一次情報：ベルヴェデーレ `https://www.belvedere.at/en/tickets`、美術史美術館 `https://www.khm.at/en/visit`、ウィーンカード `https://www.viennacitycard.at/en/`（data-name/price 属性）、要塞 `https://www.festung-hohensalzburg.at/en/your-visit/tickets`、モーツァルト生家 `https://mozarteum.at/en/museums/mozarts-birthplace/`、空港バス `https://www.viennaairportbus.com/en/informationen/tickets-und-preise`（すべて curl 可）
 - **weekend-solo-travel-osaka-kobe-2025 の title・description**（12/19に本文の予算を修正）：本文は「新幹線プラン約5万円／往復夜行バスなら3.5万円以内（ホテル1泊＋車中2泊）」に直した。title（11/14変更）の「2泊3日を予算3.5万円で制覇」と description（11/19変更）の「予算3.5万円で」は、夜行バス案で3.5万円に収まるため矛盾はないが、ホテル2泊の基本プランとは合わない。**2027/1/18以降**に seoTitle・description を「新幹線約5万円・夜行バスなら3.5万円」等に小幅修正を検討（H1は大きく変えない）。夜行バス運賃（高速バスネット `https://www.kousokubus.net/BusRsv/ja/vacantseat/entry?LINE_CD=246&JOSHA_DT=<MMDD>&JOSHA_ST_CD=130039&KOSHA_ST_CD=270010&WEB_HOW_TO_BUY=1`、curlで取得可。帰りは JOSHA_ST_CD=270010&KOSHA_ST_CD=130018）。スマートEXの料金PDFは `https://smart-ex.jp/product/<hayatoku21|hayatoku7|plan/service>/pdf/...`（curl可）。**EXサービスは2027年7月1日予約分から価格改定**（自由席・ひかり/こだま指定席は対象外）なので、2027年7月以降に早特の料金を再確認
 - **アンカー文とリンク先の食い違いの残り**（12/20に7日ルール対象外の記事を機械照合して5件修正）：12/20に変更した約70記事は照合対象外だったため、**12/27以降**に同じ照合（アンカー中のカタカナ語・地名がリンク先 title に含まれないものを抽出）を再実行する。kanazawa-solo-2nights-3days-winter-2025 の「[トリフレ](/posts/solo-travel-fun-guide-2025/)で旅行者を探す」は、トリフレのアプリ（サービス）紹介へのリンクとしては不適切だが、正しいリンク先がサイト内にないためオーナー判断で据え置き
@@ -16,7 +17,6 @@
 - **カンボジアのe-Visa料金の食い違い**（12/3調査。12/4も evisa.gov.kh はボット認証、在カンボジア日本大使館サイトは403、駐日カンボジア大使館は接続不可で未確認）：cambodia-solo-travel-guide-2025 の FAQ Q5「e-Visa 30USD／到着ビザ 36USD」と、cambodia-siemreap-solo-travel-guide-2025・vietnam-cambodia-year-end-tour-2025 の「アライバル$30／eビザ$36」が逆。公式 evisa.gov.kh はボット認証で自動取得できず未修正。WebFetch や大使館サイトで一次情報が取れたら統一する。cambodia-siemreap は11/26以降の変更で7日ルール対象（12/4以降）。同記事の危険情報の記載有無も確認
 - **カンボジアの危険情報の定期確認**（004、2026年7月2日発出：タイ国境30km以内レベル3・30〜50kmレベル2・他レベル1）。変更があれば vietnam-cambodia-year-end-tour-2025・cambodia-solo-travel-guide-2025 を更新
 - **【重要】11/29にオーナーが203記事を一括修正**（コミット 89f81e2「確認できない経験の主張を203記事から一括削除」。147記事の title/seoTitle/description を含む）。このため**12/6まではほぼ全記事が7日ルールの対象**（11/29時点で直近7日に変更のない公開記事は約100本）、**一括修正で description 等を変えた記事は2027/1/28まで60日ルールの対象**。対象抽出は必ず `git log` で確認する。これにより「確認できない一人称の体験談」と description の「実体験ベース」の次回候補はほぼ解消（11/29に公開記事を再検索し、本文の「一人旅歴○年／実際に検証／リアルな体験談／検証済み」は0件）
-- **title・description に経験の主張が残る3記事**（一括修正の対象外だったもの）：florence-winter-solo-travel-guide-2025（description「プロが伝授」）・male-minimalist-winter-packing-2025（「実証」）・year-end-solo-travel-hidden-spots-2025（「体験ベースで」）。いずれも seoTitle/description を10/25以前に変更しているため**12/24以降**に修正。year-end は12/24では年末年始直前なので、description の変更は年明けでもよい
 - **year-end-solo-travel-hidden-spots-2025 の残り**（11/29に輪島を修正、**12/6以降**）：輪島の Day 3「千里浜なぎさドライブウェイ」は冬は高波で通行止めになりやすく、震災後の通行状況も一次情報で未確認。末尾の「最終更新日 2026年9月19日」は記事全体を再確認したら更新。summer-beach-island-solo-travel-2026 の「輪島の朝市」も夏前に必要なら出張朝市の補足を
 - **トルコ記事のリラ建て交通費**（izmir・bursa・antalya、11/29調査）：İZBAN は2026年4月1日から距離制（報道では最初の20kmまで40TL＋1kmごと1.5TL）で、本文の「15TRY」は大幅に安いが、公式サイト（izban.com.tr）はJS描画で運賃を取得できず未修正。「バスマネ駅からİZBANでセルチュクへ」も、İZBANはテペキョイ乗換・TCDD地域列車はバスマネ発のため路線の記述も要確認。turkey-safety-female-guide-2026 の危険レベル表は外務省（052、2024年5月15日版）と一致していることを11/29に確認済み
 - **ケニア記事の残り**（kenya-solo-travel-guide-2025、11/22以降）：「マサイマラ国立保護区入場料 80 USD/日」は、業界サイト・報道ではナロク郡が2025年から7〜12月200USD・1〜6月100USDに改定とされるが、一次情報（ナロク郡の告示）が取れず未修正。etakenya.go.ke はJS描画で料金を自動取得できず、eTA料金（本文30 USD／予算内訳3,500 KES）と、報道にある「2026年10月から非アフリカ国籍者に旅行保険の加入が必須」も未確認。一次情報が取れたら更新。title・description の「実体験ベース」も60日ルール確認のうえ修正候補
@@ -25,7 +25,7 @@
 - **電子渡航認証の料金の定期確認**：11/15時点の公式料金＝カナダ eTA CAN$7（canada.ca、WebFetchで取得可）、豪州 ETA AUD20・アプリのみ・12か月有効（immi.homeaffairs.gov.au、curlで取得可）、英国 ETA £20（gov.uk、curlで取得可。london-solo-travel-2025 は対応済み）、NZeTA アプリNZ$17／Web NZ$23＋IVL NZ$100（INZの料金表。newzealand記事は対応済み）
 - **ETIAS の導入状況**：europe-year-end・germany・itaria・latvia-riga・pari の各記事は「2026年10月時点で未導入」。11/14時点で開始日は未発表（EU公式ページは自動取得できず、報道ベース）。開始日が発表されたら各記事を更新。2026年中の開始と書いている記事がないかも確認
 - **ESTA料金は毎年10月ごろインフレ調整で改定される**（HR-1。FY2027は2026年10月16日から$40.62、連邦官報 2026-20185）。2027年10月ごろに govinfo.gov の官報（`https://www.govinfo.gov/content/pkg/FR-<日付>/html/<文書番号>.htm`、federalregister.gov 本体はアクセス制限あり。文書番号は federalregister.gov の API `/api/v1/documents.json?conditions[term]=...` で検索可）で次の改定額を確認する
-- **ガラパゴス記事の title・seoTitle・description の季節の誤り**（galapagos-solo-travel-december-2025、**12/24以降**）：本文は11/13にチャールズ・ダーウィン財団の情報（12〜5月=暖かく雨の多いホットシーズン、6〜11月=涼しく乾いたガルーア）で修正済み。title「乾季ベストシーズン」・seoTitle「乾季の8日間プラン」・description「乾季で海も陸も最高の季節」「実体験ベース」が残る。title は「乾季」→「ホットシーズン入り」程度の小幅修正に。本文の「1USD=157円(2026年9月現在)」も実勢と照合する
+- **ガラパゴス記事の title・seoTitle・description**（galapagos-solo-travel-december-2025）：description は11/29の一括修正で変更されているため、**2027/1/28以降**に title・seoTitle・description をまとめて修正する（title「乾季ベストシーズン」→「ホットシーズン入り」程度の小幅修正、seoTitle「乾季の8日間プラン」、description「乾季で海も陸も最高の季節」「予算40万円プラン」→「40万円台」）。本文の季節は11/13、入島料は12/24に修正済み。予算表の「2025年11月時点」・末尾「最終更新日 2026年9月19日」は記事全体（宿・フェリー・ツアー料金）を再確認したら更新。島間フェリー$30・ツアー料金は未確認。為替1USD=157円（12/24実勢161.8円、ずれ3%）
 - **solo-daytrip-recommendations-2025 の出典付き統計**：冒頭の「エクスペディア調査：世界の旅行者の63%が第2の旅行先に関心、日本48%」（Unpack'25）と「OZmall調査：61%がリフレッシュ」は出典名があるため据え置き。原典で数字を確認できたら残し、違えば修正
 - **バンクーバー記事の残り**（12/18に TransLink の運賃を2記事で対応、次は**12/25以降**）：vancouver-winter のマーケット内のホットワイン10 CAD・ソーセージ12 CADは未確認。予算表の「2025-11-27時点」・参照欄の「1 CAD = 108円(2025年11月現在)」（実勢約112.7円、ずれ-4%で閾値未満）は記事全体を再確認したら更新。vancouver-solo-travel-3nights の展望台（約2,300円）・水族館（約4,800円）は vancouverlookout.com（ボット認証）・vanaqua.org（403）とも自動取得できず未確認。空港タクシーの定額「約$35」も yvr.ca が403で未確認。Mobi のシェアサイクル「30分$1.75〜」も未確認。同記事末尾の「最終更新日 2026年9月19日」は記事全体を再確認したら更新。TransLink の運賃は `https://www.translink.ca/transit-fares/pricing-and-fare-zones`、空港追加料金は `/transit-fares/transferring-and-addfare`（どちらも curl 可。運賃改定は例年7月1日）
 - **中東の危険情報の定期確認**：UAE（042）・オマーン（047）・カタール（048）・クウェート（049）・バーレーン（053）は6/25からレベル2、サウジ（050）は10/22に主要州レベル3、イスラエル（044）はガザ以外レベル2、エジプト（094）は大カイロ・ルクソール・アスワン等レベル1、モロッコ（124）は全土レベル1、チュニジア（113）は主要部レベル1（いずれも11/12確認、11/19に全9か国とサウジの更新日が変わっていないことを再確認）。URLは `https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_<番号>.html`。変更があればドバイ・サウジ・卒業旅行記事の注記を更新する。経由地としてのドーハ/ドバイ（乗継便の記述）は対象外とした
@@ -43,6 +43,20 @@
 - 為替チェック用の考え方：`1<通貨>=<数値>円` / `JPY` 表記を全記事から抽出し、open.er-api.com と fawazahmed0/currency-api の2ソースで比較。範囲表記や「〜」区切りは抽出漏れがあるので正規表現を広げる
 - エジプトの遺跡料金は egymonuments.gov.eg の各ページ「Tickets」欄が一次情報（個別ページはcurlで取得可。一覧は POST /umbraco/api/MapsWebAPI/GetAllMapPins）
 - ボリビア・アルゼンチンは変動相場・高インフレのため円換算の全面書き換えはせず注記で対応した。現地料金が一次情報で取れたら本文を更新
+
+## 2026-12-24：ガラパゴス国立公園の入島料（$100→$200、2024年8月改定）を4記事で公式情報に合わせて修正
+
+### やったこと
+- 次回候補の確認：「title・description に経験の主張が残る3記事」（florence・male-minimalist・year-end）は12/20のコミット 371772c で description を修正済みだったため次回候補から削除。ガラパゴス記事の title 等は description が11/29に変更されているため60日ルールで見送り（2027/1/28以降）。germany-christmas の泊数問題も title 変更を伴うため見送り。内部リンク（存在しない記事・draft・末尾スラッシュなし・孤立記事）は公開345本で0件
+- ガラパゴス記事の確認中に、国立公園入場料が旧額の$100のままと判明。ガラパゴス国立公園局の公式ページ `https://galapagos.gob.ec/informacion-de-interes-para-la-llegada-a-las-islas/`（curl 可）で、**外国人12歳以上 US$200・12歳未満 US$100（2024年8月1日から）**、TCT は **US$20・キト／グアヤキルの空港で航空会社のチェックイン前に取得**（最長2か月滞在）を確認
+- galapagos-solo-travel-december-2025：予算表の入島料 15,000円→31,400円（$200×157円）、総予算 398,000→414,400円、見出し・導入・まとめの「予算40万円」→「40万円台」、Day 1・入島手続きの$100→$200、TCTの取得タイミングを追記（5か所＋予算表）。title・seoTitle・description は変更なし
+- ecuador-solo-travel-guide-2025：入島料 15,000円→33,000円（$200＋TCT $20、1USD=150円）、総予算・合計 500,000→518,000円、見出し「予算50万円台」、FAQ Q3 を約52万円の目安に、「機内でトランジットカード購入」（誤り）をキト空港で取得に修正、根拠のない「荷物検査手数料含む」を削除（6か所＋予算表）。title・description（「予算50万円」）は変更なし
+- south-america-solo-travel-ranking-2025：「入場料100USD(約15,800円)」→「200USD(約32,000円、2024年8月改定)」（1か所）
+- south-america-solo-travel-budget-guide-2026：表の「入場料15,000円」→「200USD（約3.2万円）」（1か所）
+- lastmod を4記事とも2026-12-24に
+
+### 確認結果
+- `npm run build` 成功。out/ で4記事の title・修正箇所（$200、414,400円、518,000円、TCT）を確認
 
 ## 2026-12-23：中欧クリスマスマーケット記事の夜行列車の時刻と、ハンガリー記事の予算内訳の計算ずれを修正
 
