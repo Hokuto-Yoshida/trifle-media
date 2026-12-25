@@ -4,6 +4,7 @@
 
 ## 次回候補
 
+- **「2025年最新入国情報」見出しの残り**（12/25にベトナム3・カンボジア・フィリピン・インドネシア・マレーシアの7記事を対応）：hongkong-year-end-solo-travel-2025（「入国カードは機内で記入」「申告不要：10,000 HKD以下」は要確認。香港の現金申告は12万HKD超とされる。入境事務處・税関の公式で確認）、macau-solo-travel-guide-2025（通貨申告12万パタカ）、goldcoast-spring-solo-travel-november-2025（ETA・検疫）、cuba-female-solo-travel-complete-guide-2025、tunisia-female-solo-travel-guide-2025 の入国情報を外務省の安全対策基礎データで照合する（オーストラリアは `pcsafetymeasure_071`）。cambodia-siemreap の「アライバル$30／eビザ$36」は既存の次回候補（カンボジアのe-Visa料金）のとおり未確認のまま。ほかの記事の本文の「2025年最新」（導入文・治安の見出し等）は情報を再確認したときに合わせて直す
 - **エクアドル記事の残り**（ecuador-solo-travel-guide-2025、12/24に入島料を修正、次は**12/31以降**）：title・description の「予算50万円」と本文の総予算518,000円（見出しは「50万円台」）のずれ。title 等は11/19以前から未変更のため、必要なら「50万円台」へ小幅修正を検討。為替1USD=150円（実勢161.8円、ずれ-7.3%で閾値未満、8%を超えたら円換算を更新）。予算表の「2025-10-16時点」・導入の「2025年10月最新の治安情報」は外務省の危険情報（エクアドル）を確認したら更新。国内線・ツアー料金は未確認。入島料の現金払いの要否は公式ページに記載がなく、入島料の「現金のみ」表記は2記事とも削除した
 - **ウィーン関連記事の残り**（12/21に入場料・ウィーンカード・CAT・空港バスを2記事で対応、次は**12/28以降**）：ウィーン市交通（Wiener Linien）の運賃（austria の「72時間パス21.30 EUR」「1回券・トラム2.60 EUR」、vienna の「地下鉄24時間券 8€」）と S7 の空港〜市内（austria 4.80 EUR・vienna 4.40€。空港公式は「ab Euro 4,10」）は、wienerlinien.at がJS描画で curl・WebFetch とも取得できず未確認。国立歌劇場の立ち見10 EUR も未確認。vienna の総予算が159,400円になり見出し・本文の「予算15万円」と約9,000円ずれる（description にも「予算15万円」。description は60日ルール確認のうえ判断）。一次情報：ベルヴェデーレ `https://www.belvedere.at/en/tickets`、美術史美術館 `https://www.khm.at/en/visit`、ウィーンカード `https://www.viennacitycard.at/en/`（data-name/price 属性）、要塞 `https://www.festung-hohensalzburg.at/en/your-visit/tickets`、モーツァルト生家 `https://mozarteum.at/en/museums/mozarts-birthplace/`、空港バス `https://www.viennaairportbus.com/en/informationen/tickets-und-preise`（すべて curl 可）
 - **weekend-solo-travel-osaka-kobe-2025 の title・description**（12/19に本文の予算を修正）：本文は「新幹線プラン約5万円／往復夜行バスなら3.5万円以内（ホテル1泊＋車中2泊）」に直した。title（11/14変更）の「2泊3日を予算3.5万円で制覇」と description（11/19変更）の「予算3.5万円で」は、夜行バス案で3.5万円に収まるため矛盾はないが、ホテル2泊の基本プランとは合わない。**2027/1/18以降**に seoTitle・description を「新幹線約5万円・夜行バスなら3.5万円」等に小幅修正を検討（H1は大きく変えない）。夜行バス運賃（高速バスネット `https://www.kousokubus.net/BusRsv/ja/vacantseat/entry?LINE_CD=246&JOSHA_DT=<MMDD>&JOSHA_ST_CD=130039&KOSHA_ST_CD=270010&WEB_HOW_TO_BUY=1`、curlで取得可。帰りは JOSHA_ST_CD=270010&KOSHA_ST_CD=130018）。スマートEXの料金PDFは `https://smart-ex.jp/product/<hayatoku21|hayatoku7|plan/service>/pdf/...`（curl可）。**EXサービスは2027年7月1日予約分から価格改定**（自由席・ひかり/こだま指定席は対象外）なので、2027年7月以降に早特の料金を再確認
@@ -43,6 +44,20 @@
 - 為替チェック用の考え方：`1<通貨>=<数値>円` / `JPY` 表記を全記事から抽出し、open.er-api.com と fawazahmed0/currency-api の2ソースで比較。範囲表記や「〜」区切りは抽出漏れがあるので正規表現を広げる
 - エジプトの遺跡料金は egymonuments.gov.eg の各ページ「Tickets」欄が一次情報（個別ページはcurlで取得可。一覧は POST /umbraco/api/MapsWebAPI/GetAllMapPins）
 - ボリビア・アルゼンチンは変動相場・高インフレのため円換算の全面書き換えはせず注記で対応した。現地料金が一次情報で取れたら本文を更新
+
+## 2026-12-25：「2025年最新入国情報」の7記事の入国要件を外務省の安全対策基礎データで照合・修正
+
+### やったこと
+- 次回候補の「まとめ記事のビザ一覧表」は、first-overseas はアジア5か国のみで確認済み、budget-200k は一覧表がなく対象外と判明。代わりに、見出しで「2025年最新入国情報」とうたう公開記事（7日ルール外）の入国情報を、外務省の安全対策基礎データ（ベトナム015・フィリピン013・カンボジア004・インドネシア002・マレーシア017、curl で取得可）で照合した
+- hanoi-solo-travel-budget-guide-2025・hochiminh-solo-travel-november-2025・hoian-solo-travel-lantern-festival-2025：ビザ免除の条件（残存6か月＋出国航空券、延長不可）を追記。外務省の記載にない「入国カードを機内で配布」を入国審査の説明に、hoian の根拠不明の「電子入国申告」を削除。hochiminh の税関（酒類は22度以上1.5L、持ち込み禁止の「生鮮食品」→爆発物・骨董品、電子たばこ・加熱式たばこは2025/1/1から罰金対象、現金申告に1,500万ドンを追記）
+- cambodia-siemreap-solo-travel-guide-2025：e-Arrival の「2025年1月から完全オンライン化」を、到着7日前から arrival.gov.kh／アプリ CeA で提出、に修正
+- boracay-solo-december-2025：「入国カードは機内で配布」→ eTravel（etravel.gov.ph）の事前登録が必要に修正。残存期間の注記を追加
+- jakarta-bali-year-end-solo-guide-2025：All Indonesia の登録開始「到着2〜3日前」→「3日前」。「持込禁止品：タバコ200本以上・アルコール1リットル以上」は免税範囲の誤記のため、禁止品（違法薬物・武器・ポルノ）と免税範囲（紙巻き200本・酒類1L、超過分は廃棄。PMK 203/2017・82/2024、報道で確認）に分けた
+- malaysia-solo-travel-kualalumpur-2025：MDAC の登録時期「フライト前またはフライト中」→「出発3日前から公式サイトで」（2か所）
+- 7記事の見出しを「入国情報（2026年12月確認）」にし、lastmod を2026-12-25に。title・seoTitle・description は変更なし。修正件数：7記事・計18か所
+
+### 確認結果
+- `npm ci` → `npm run build` 成功。out/ で7記事の title と修正箇所を確認
 
 ## 2026-12-24：ガラパゴス国立公園の入島料（$100→$200、2024年8月改定）を4記事で公式情報に合わせて修正
 
