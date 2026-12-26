@@ -4,7 +4,7 @@
 
 ## 次回候補
 
-- **「2025年最新入国情報」見出しの残り**（12/25にベトナム3・カンボジア・フィリピン・インドネシア・マレーシアの7記事を対応）：hongkong-year-end-solo-travel-2025（「入国カードは機内で記入」「申告不要：10,000 HKD以下」は要確認。香港の現金申告は12万HKD超とされる。入境事務處・税関の公式で確認）、macau-solo-travel-guide-2025（通貨申告12万パタカ）、goldcoast-spring-solo-travel-november-2025（ETA・検疫）、cuba-female-solo-travel-complete-guide-2025、tunisia-female-solo-travel-guide-2025 の入国情報を外務省の安全対策基礎データで照合する（オーストラリアは `pcsafetymeasure_071`）。cambodia-siemreap の「アライバル$30／eビザ$36」は既存の次回候補（カンボジアのe-Visa料金）のとおり未確認のまま。ほかの記事の本文の「2025年最新」（導入文・治安の見出し等）は情報を再確認したときに合わせて直す
+- **「2025年最新入国情報」の対応後の残り**（12/25・12/26で見出しのある全12記事を対応）：キューバ電子ビザの料金（予算表は3,000円の目安のまま「料金は申請先で確認」と注記。evisacuba.cu はこの環境から接続不可、報道では約50USDとの記載もある。2026年11月に consular.cu への移行の報道もあり、公式で確認できたら予算表と合計を更新）、cuba の「延長可能」「90日」の記述は削除し原則30日とした。tunisia の酒1L・タバコ200本の免税範囲、macau のパスポート残存30日以上、goldcoast の「渡航3日前までに申請推奨」は一次情報で未確認のまま据え置き。cambodia-siemreap の「アライバル$30／eビザ$36」は既存の次回候補（カンボジアのe-Visa料金）のとおり。5記事末尾の「最終更新日」は記事全体を再確認したら更新
 - **エクアドル記事の残り**（ecuador-solo-travel-guide-2025、12/24に入島料を修正、次は**12/31以降**）：title・description の「予算50万円」と本文の総予算518,000円（見出しは「50万円台」）のずれ。title 等は11/19以前から未変更のため、必要なら「50万円台」へ小幅修正を検討。為替1USD=150円（実勢161.8円、ずれ-7.3%で閾値未満、8%を超えたら円換算を更新）。予算表の「2025-10-16時点」・導入の「2025年10月最新の治安情報」は外務省の危険情報（エクアドル）を確認したら更新。国内線・ツアー料金は未確認。入島料の現金払いの要否は公式ページに記載がなく、入島料の「現金のみ」表記は2記事とも削除した
 - **ウィーン関連記事の残り**（12/21に入場料・ウィーンカード・CAT・空港バスを2記事で対応、次は**12/28以降**）：ウィーン市交通（Wiener Linien）の運賃（austria の「72時間パス21.30 EUR」「1回券・トラム2.60 EUR」、vienna の「地下鉄24時間券 8€」）と S7 の空港〜市内（austria 4.80 EUR・vienna 4.40€。空港公式は「ab Euro 4,10」）は、wienerlinien.at がJS描画で curl・WebFetch とも取得できず未確認。国立歌劇場の立ち見10 EUR も未確認。vienna の総予算が159,400円になり見出し・本文の「予算15万円」と約9,000円ずれる（description にも「予算15万円」。description は60日ルール確認のうえ判断）。一次情報：ベルヴェデーレ `https://www.belvedere.at/en/tickets`、美術史美術館 `https://www.khm.at/en/visit`、ウィーンカード `https://www.viennacitycard.at/en/`（data-name/price 属性）、要塞 `https://www.festung-hohensalzburg.at/en/your-visit/tickets`、モーツァルト生家 `https://mozarteum.at/en/museums/mozarts-birthplace/`、空港バス `https://www.viennaairportbus.com/en/informationen/tickets-und-preise`（すべて curl 可）
 - **weekend-solo-travel-osaka-kobe-2025 の title・description**（12/19に本文の予算を修正）：本文は「新幹線プラン約5万円／往復夜行バスなら3.5万円以内（ホテル1泊＋車中2泊）」に直した。title（11/14変更）の「2泊3日を予算3.5万円で制覇」と description（11/19変更）の「予算3.5万円で」は、夜行バス案で3.5万円に収まるため矛盾はないが、ホテル2泊の基本プランとは合わない。**2027/1/18以降**に seoTitle・description を「新幹線約5万円・夜行バスなら3.5万円」等に小幅修正を検討（H1は大きく変えない）。夜行バス運賃（高速バスネット `https://www.kousokubus.net/BusRsv/ja/vacantseat/entry?LINE_CD=246&JOSHA_DT=<MMDD>&JOSHA_ST_CD=130039&KOSHA_ST_CD=270010&WEB_HOW_TO_BUY=1`、curlで取得可。帰りは JOSHA_ST_CD=270010&KOSHA_ST_CD=130018）。スマートEXの料金PDFは `https://smart-ex.jp/product/<hayatoku21|hayatoku7|plan/service>/pdf/...`（curl可）。**EXサービスは2027年7月1日予約分から価格改定**（自由席・ひかり/こだま指定席は対象外）なので、2027年7月以降に早特の料金を再確認
@@ -44,6 +44,20 @@
 - 為替チェック用の考え方：`1<通貨>=<数値>円` / `JPY` 表記を全記事から抽出し、open.er-api.com と fawazahmed0/currency-api の2ソースで比較。範囲表記や「〜」区切りは抽出漏れがあるので正規表現を広げる
 - エジプトの遺跡料金は egymonuments.gov.eg の各ページ「Tickets」欄が一次情報（個別ページはcurlで取得可。一覧は POST /umbraco/api/MapsWebAPI/GetAllMapPins）
 - ボリビア・アルゼンチンは変動相場・高インフレのため円換算の全面書き換えはせず注記で対応した。現地料金が一次情報で取れたら本文を更新
+
+## 2026-12-26：「2025年最新入国情報」の残り5記事（香港・マカオ・ゴールドコースト・チュニジア・キューバ）の入国要件を外務省の安全対策基礎データで照合・修正
+
+### やったこと
+- 次回候補から。外務省の安全対策基礎データ（香港016・マカオ036・オーストラリア071・チュニジア113・キューバ245。URLは `pcsafetymeasure_<番号>.html`、curl 可）と、香港入境事務處FAQ・香港税関（customs.gov.hk の Duty-free Concessions、curl 可）・豪州 ABF「Can you bring it in?」（curl 可）で照合。5記事とも直近7日・60日ルールの対象外（title・seoTitle・description は変更なし）
+- hongkong-year-end-solo-travel-2025：「入国カードは機内で記入」→ 2024年10月16日に廃止、記入不要。免税範囲を「30度超の酒類1L・紙巻き19本（または葉巻1本・刻み25g）」に。根拠のない「持ち込み禁止：肉製品・生鮮食品」→ 電子タバコ・加熱式タバコ（2026/4/30以降は公共の場での所持も禁止）・麻薬銃器・模造品に。「申告不要：10,000 HKD以下」（誤り）→ 12万HKD以上は申告（3か所）
+- macau-solo-travel-guide-2025：12万パタカの円換算 約213万円→約240万円（実勢1MOP=20.05円）、電子タバコ・加熱式タバコの持ち込み禁止を追記（2か所）
+- goldcoast-spring-solo-travel-november-2025：「食品・植物製品は原則禁止」→ 生の果物・手作り食品は不可、食品・医薬品・免税超過の酒たばこは申告（1か所）。ETA 20AUD の円換算（110.5円）は実勢105.5円でずれ4.7%のため据え置き
+- tunisia-female-solo-travel-guide-2025：パスポート残存「6か月以上」→「滞在日数＋3か月以上」（2か所）、外貨申告（持ち込み2万TND相当以上・出国時5,000TND相当以上の持ち出し予定）と両替証明書の保管を追記
+- cuba-female-solo-travel-complete-guide-2025：2025年7月1日から電子ビザが唯一の有効な入国手段（キューバ観光省発表、外務省掲載）なのに「航空会社カウンターでツーリストカード購入」のままだったため、入国・ビザ情報と予算表・予算内訳を電子ビザに修正。D'VIAJEROS の事前入力義務、医療保険加入の義務、5,000USD超の外貨申告、カナダ乗継時のeTAを追記。根拠のない「現地で90日まで延長可能」を削除（6か所）
+- 5記事の見出しを「入国情報（2026年12月確認）」等にし、lastmod を2026-12-26に。修正件数：5記事・計14か所
+
+### 確認結果
+- `npm run build` 成功。out/ で5記事の title と修正箇所を確認
 
 ## 2026-12-25：「2025年最新入国情報」の7記事の入国要件を外務省の安全対策基礎データで照合・修正
 
