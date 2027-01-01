@@ -24,7 +24,7 @@
 - **トルコ記事のリラ建て交通費**（izmir・bursa・antalya、11/29調査）：İZBAN は2026年4月1日から距離制（報道では最初の20kmまで40TL＋1kmごと1.5TL）で、本文の「15TRY」は大幅に安いが、公式サイト（izban.com.tr）はJS描画で運賃を取得できず未修正。「バスマネ駅からİZBANでセルチュクへ」も、İZBANはテペキョイ乗換・TCDD地域列車はバスマネ発のため路線の記述も要確認。turkey-safety-female-guide-2026 の危険レベル表は外務省（052、2024年5月15日版）と一致していることを11/29に確認済み
 - **ケニア記事の残り**（kenya-solo-travel-guide-2025、11/22以降）：「マサイマラ国立保護区入場料 80 USD/日」は、業界サイト・報道ではナロク郡が2025年から7〜12月200USD・1〜6月100USDに改定とされるが、一次情報（ナロク郡の告示）が取れず未修正。etakenya.go.ke はJS描画で料金を自動取得できず、eTA料金（本文30 USD／予算内訳3,500 KES）と、報道にある「2026年10月から非アフリカ国籍者に旅行保険の加入が必須」も未確認。一次情報が取れたら更新。title・description の「実体験ベース」も60日ルール確認のうえ修正候補
 - **冬のイベント記事の日程確認の続き**（11/30にウィーン・国内クリスマス・草津、12/8に国内クリスマス記事の残り6会場を実施）：yamagata-zao-juhyo の仙台〜山形蔵王の冬季高速バス（前シーズンの情報のまま）とはながさバスの冬ダイヤ（両社サイトは12/1時点でこの環境から接続できず）。ほか kinosaki・ise-jingu の冬記事、ヨーロッパのクリスマスマーケット記事（baltic・europe-rail 等。7日ルール確認）に前年の日程が残っていないか確認。vienna 記事の末尾「最終更新日 2025年11月1日」と予算表の注記（1ユーロ=163円）は記事全体を再確認したら更新。christmas-solo-travel-domestic-illumination-2026 の description「札幌・函館・横浜は12/25で終了」は公式と一致（変更不要）
-- **K-ETA延長の残り**：busan-solo-travel-winter-2027 の description「K-ETA免除の期限（2026年12月31日）」は11/2設定のため**2027/1/1以降**に「2027年12月31日まで延長」へ直す（本文は11/27修正済み）。solo-travel-budget-planning-guide-2025 は12/1に対応済み。一次情報は韓国観光公社 `https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1596082`（WebFetchで取得可。k-eta.go.kr の掲示板の直接取得は不可）
+- **中国・韓国の入国免除の期限（定期確認）**：中国の単方面ビザ免除（日本含む49か国、30日以内）は2028年12月31日まで（中国外交部 2026/12/1 記者会見 `https://www.mfa.gov.cn/web/wjdt_674879/fyrbt_674889/202612/t20261201_12070860.shtml`、curl可）。韓国のK-ETA一時免除は2027年12月31日まで（visitkorea、WebFetch可）。2027年11〜12月ごろに K-ETA の再延長の有無を確認し、busan・korea 系記事を更新。新記事が中国のビザ免除を「2026年12月31日まで」と書いていないか時々確認（golden-week-solo-travel-2026 は draft のため対象外）
 - **電子渡航認証の料金の定期確認**：11/15時点の公式料金＝カナダ eTA CAN$7（canada.ca、WebFetchで取得可）、豪州 ETA AUD20・アプリのみ・12か月有効（immi.homeaffairs.gov.au、curlで取得可）、英国 ETA £20（gov.uk、curlで取得可。london-solo-travel-2025 は対応済み）、NZeTA アプリNZ$17／Web NZ$23＋IVL NZ$100（INZの料金表。newzealand記事は対応済み）
 - **ETIAS の導入状況**：europe-year-end・germany・itaria・latvia-riga・pari の各記事は「2026年10月時点で未導入」。11/14時点で開始日は未発表（EU公式ページは自動取得できず、報道ベース）。開始日が発表されたら各記事を更新。2026年中の開始と書いている記事がないかも確認
 - **ESTA料金は毎年10月ごろインフレ調整で改定される**（HR-1。FY2027は2026年10月16日から$40.62、連邦官報 2026-20185）。2027年10月ごろに govinfo.gov の官報（`https://www.govinfo.gov/content/pkg/FR-<日付>/html/<文書番号>.htm`、federalregister.gov 本体はアクセス制限あり。文書番号は federalregister.gov の API `/api/v1/documents.json?conditions[term]=...` で検索可）で次の改定額を確認する
@@ -46,6 +46,19 @@
 - 為替チェック用の考え方：`1<通貨>=<数値>円` / `JPY` 表記を全記事から抽出し、open.er-api.com と fawazahmed0/currency-api の2ソースで比較。範囲表記や「〜」区切りは抽出漏れがあるので正規表現を広げる
 - エジプトの遺跡料金は egymonuments.gov.eg の各ページ「Tickets」欄が一次情報（個別ページはcurlで取得可。一覧は POST /umbraco/api/MapsWebAPI/GetAllMapPins）
 - ボリビア・アルゼンチンは変動相場・高インフレのため円換算の全面書き換えはせず注記で対応した。現地料金が一次情報で取れたら本文を更新
+
+## 2027-01-01（定例）：中国のビザ免除延長（2028年末まで）と釜山記事の K-ETA 期限を反映
+
+### やったこと
+- 期限を過ぎた「2026年12月31日まで」の記述を点検。中国外交部の2026年12月1日の記者会見記録（毛寧報道官「对法国等49国单方面免签政策延长至2028年12月31日」）と、光明網の領事司通知の転載（名簿に日本、一般旅券・30日以内）で延長を確認
+- beijing-solo-travel-guide-2025：導入・見出し「1. 2026年12月31日までビザ免除！」と本文（「※2026年以降は要確認」を削除）・FAQ Q4・まとめの計4か所を2028年12月31日までに修正。lastmod を2027-01-01に
+- shanghai-solo-travel-guide-2025：FAQ Q4 の「2026年12月31日まで延長（2027年以降は未定）」を2028年12月31日までに修正。lastmod を2027-01-01に
+- busan-solo-travel-winter-2027：次回候補どおり description の「K-ETA免除の期限（2026年12月31日）」を「K-ETA免除（2027年12月31日まで延長）」に（description は11/2設定で60日経過。visitkorea で2027年末までを再確認）。情報確認日の K-ETA 再確認日と lastmod を2027-01-01に
+- 修正件数：3記事・計9か所（title・seoTitle は変更なし。両中国記事の末尾「最終更新日」は記事全体の再確認ではないため据え置き）
+
+### 確認結果
+- `npm ci` → `npm run build` 成功。out/ で3記事の title（変更なし）・PR表記・修正箇所を確認し、北京・上海記事から「2026年12月31日」が消えたことを確認
+- netlify.toml は変更なし
 
 ## 2026-12-31（定例）：GW記事へのアンカー「15選」→「10選」の続き
 
